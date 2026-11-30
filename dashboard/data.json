@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-11-30T10:17:41.753055Z",
+  "generated_at": "2026-11-30T23:31:43.494821Z",
   "segment1": [
+    {
+      "title": "A transcription firm used by police, prosecutors, and tech giants exposed customer data online",
+      "url": "https://databreaches.net/2026/11/30/a-transcription-firm-used-by-police-prosecutors-and-tech-giants-exposed-customer-data-online/",
+      "published": "Mon, 30 Nov 2026 14:23:20 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Ransomware Hackers Use AI Assistant to Target Hospitals and Schools, Steal Data and Lock Files",
+      "url": "https://databreaches.net/2026/11/30/ransomware-hackers-use-ai-assistant-to-target-hospitals-and-schools-steal-data-and-lock-files/",
+      "published": "Mon, 30 Nov 2026 13:17:38 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Hong Kong to revive plans to fine privacy violators, offer cybersecurity support",
+      "url": "https://databreaches.net/2026/11/30/hong-kong-to-revive-plans-to-fine-privacy-violators-offer-cybersecurity-support/",
+      "published": "Mon, 30 Nov 2026 13:17:30 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Buda crypto exchange says hacker accessed 190K customers’ data by guessing a password",
+      "url": "https://databreaches.net/2026/11/30/buda-crypto-exchange-says-hacker-accessed-190k-customers-data-by-guessing-a-password/",
+      "published": "Mon, 30 Nov 2026 13:17:14 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "AU:  Hi-View Resources loses $1.64 million in cyberattack",
       "url": "https://databreaches.net/2026/11/29/au-hi-view-resources-loses-1-64-million-in-cyberattack/",
@@ -35,35 +59,35 @@
       "title": "Hong Kong’s Octopus cyberattack exposes data of nearly 30K customers and merchants",
       "url": "https://databreaches.net/2026/11/28/hong-kongs-octopus-cyberattack-exposes-data-of-nearly-30k-customers-and-merchants/",
       "published": "Sat, 28 Nov 2026 13:28:22 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Hong Kong’s SmartPLAY data breach potentially exposes 90K users",
-      "url": "https://databreaches.net/2026/11/28/hong-kongs-smartplay-data-breach-potentially-exposes-90k-users/",
-      "published": "Sat, 28 Nov 2026 13:24:31 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Korea Post’s mobile service hacked, with personal data of at least 113,000 customers leaked",
-      "url": "https://databreaches.net/2026/11/28/korea-posts-mobile-service-hacked-with-personal-data-of-at-least-113000-customers-leaked/",
-      "published": "Sat, 28 Nov 2026 13:18:01 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "HK: App breach may expose 500,000 construction workers",
-      "url": "https://databreaches.net/2026/11/28/hk-app-breach-may-expose-500000-construction-workers/",
-      "published": "Sat, 28 Nov 2026 13:17:56 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Boston Scientific Data Breach – Hackers Steal Personal Information via Voice Phishing Attack",
-      "url": "https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/",
-      "published": "Sat, 28 Nov 2026 13:17:36 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "A transcription firm used by police, prosecutors, and tech giants exposed customer data online",
+      "url": "https://databreaches.net/2026/11/30/a-transcription-firm-used-by-police-prosecutors-and-tech-giants-exposed-customer-data-online/",
+      "published": "Mon, 30 Nov 2026 14:23:20 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Ransomware Hackers Use AI Assistant to Target Hospitals and Schools, Steal Data and Lock Files",
+      "url": "https://databreaches.net/2026/11/30/ransomware-hackers-use-ai-assistant-to-target-hospitals-and-schools-steal-data-and-lock-files/",
+      "published": "Mon, 30 Nov 2026 13:17:38 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Hong Kong to revive plans to fine privacy violators, offer cybersecurity support",
+      "url": "https://databreaches.net/2026/11/30/hong-kong-to-revive-plans-to-fine-privacy-violators-offer-cybersecurity-support/",
+      "published": "Mon, 30 Nov 2026 13:17:30 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Buda crypto exchange says hacker accessed 190K customers’ data by guessing a password",
+      "url": "https://databreaches.net/2026/11/30/buda-crypto-exchange-says-hacker-accessed-190k-customers-data-by-guessing-a-password/",
+      "published": "Mon, 30 Nov 2026 13:17:14 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "AU:  Hi-View Resources loses $1.64 million in cyberattack",
       "url": "https://databreaches.net/2026/11/29/au-hi-view-resources-loses-1-64-million-in-cyberattack/",
       "published": "Mon, 30 Nov 2026 00:39:15 +0000",
@@ -97,30 +121,6 @@
       "title": "Hong Kong’s Octopus cyberattack exposes data of nearly 30K customers and merchants",
       "url": "https://databreaches.net/2026/11/28/hong-kongs-octopus-cyberattack-exposes-data-of-nearly-30k-customers-and-merchants/",
       "published": "Sat, 28 Nov 2026 13:28:22 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Hong Kong’s SmartPLAY data breach potentially exposes 90K users",
-      "url": "https://databreaches.net/2026/11/28/hong-kongs-smartplay-data-breach-potentially-exposes-90k-users/",
-      "published": "Sat, 28 Nov 2026 13:24:31 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Korea Post’s mobile service hacked, with personal data of at least 113,000 customers leaked",
-      "url": "https://databreaches.net/2026/11/28/korea-posts-mobile-service-hacked-with-personal-data-of-at-least-113000-customers-leaked/",
-      "published": "Sat, 28 Nov 2026 13:18:01 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "HK: App breach may expose 500,000 construction workers",
-      "url": "https://databreaches.net/2026/11/28/hk-app-breach-may-expose-500000-construction-workers/",
-      "published": "Sat, 28 Nov 2026 13:17:56 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Boston Scientific Data Breach – Hackers Steal Personal Information via Voice Phishing Attack",
-      "url": "https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/",
-      "published": "Sat, 28 Nov 2026 13:17:36 +0000",
       "source": "DataBreaches.Net"
     }
   ],
@@ -186,6 +186,54 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "published": "Mon, 30 Nov 2026 18:16:29 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "published": "Mon, 30 Nov 2026 16:26:26 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "published": "Mon, 30 Nov 2026 15:18:59 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "published": "Mon, 30 Nov 2026 11:20:14 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "AI agents can cut security corners—and you wouldn’t even notice",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+      "published": "Mon, 30 Nov 2026 10:01:11 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "published": "Mon, 30 Nov 2026 08:08:08 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "published": "Mon, 30 Nov 2026 07:39:54 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Com group leader gets 14.5 years for blackmailing young girls",
+      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "published": "Mon, 30 Nov 2026 06:24:10 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "RuneScape dev discloses breach, warns players to change passwords",
       "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
       "published": "Mon, 30 Nov 2026 05:10:14 -0500",
@@ -228,52 +276,46 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "published": "Fri, 27 Nov 2026 13:57:42 -0500",
-      "source": "BleepingComputer"
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "published": "Mon, 30 Nov 2026 23:23:41 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "published": "Fri, 27 Nov 2026 12:06:13 -0500",
-      "source": "BleepingComputer"
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "published": "Mon, 30 Nov 2026 22:08:52 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "published": "Fri, 27 Nov 2026 10:09:40 -0500",
-      "source": "BleepingComputer"
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "published": "Mon, 30 Nov 2026 21:32:56 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "published": "Fri, 27 Nov 2026 10:00:10 -0500",
-      "source": "BleepingComputer"
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "published": "Mon, 30 Nov 2026 20:46:38 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "published": "Fri, 27 Nov 2026 09:22:06 -0500",
-      "source": "BleepingComputer"
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "published": "Mon, 30 Nov 2026 17:53:02 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-      "published": "Fri, 27 Nov 2026 06:18:36 -0500",
-      "source": "BleepingComputer"
+      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "published": "Mon, 30 Nov 2026 17:34:14 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "published": "Fri, 27 Nov 2026 05:10:15 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-      "published": "Fri, 27 Nov 2026 04:56:36 -0500",
-      "source": "BleepingComputer"
+      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+      "published": "Mon, 30 Nov 2026 16:13:14 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
@@ -351,48 +393,6 @@
       "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
       "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
       "published": "Thu, 26 Nov 2026 16:27:25 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-      "published": "Thu, 26 Nov 2026 12:32:34 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-      "published": "Thu, 26 Nov 2026 12:14:46 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
-      "url": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
-      "published": "Thu, 26 Nov 2026 09:18:52 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-      "published": "Wed, 25 Nov 2026 18:18:54 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-      "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-      "published": "Wed, 25 Nov 2026 18:00:08 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-      "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-      "published": "Wed, 25 Nov 2026 17:21:48 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-      "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-      "published": "Wed, 25 Nov 2026 16:53:26 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,54 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "published": "Mon, 30 Nov 2026 18:16:29 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "published": "Mon, 30 Nov 2026 16:26:26 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "published": "Mon, 30 Nov 2026 15:18:59 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "published": "Mon, 30 Nov 2026 11:20:14 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "AI agents can cut security corners—and you wouldn’t even notice",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+      "published": "Mon, 30 Nov 2026 10:01:11 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "published": "Mon, 30 Nov 2026 08:08:08 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "published": "Mon, 30 Nov 2026 07:39:54 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Com group leader gets 14.5 years for blackmailing young girls",
+      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "published": "Mon, 30 Nov 2026 06:24:10 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "RuneScape dev discloses breach, warns players to change passwords",
       "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
       "published": "Mon, 30 Nov 2026 05:10:14 -0500",
@@ -560,52 +608,46 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "published": "Fri, 27 Nov 2026 13:57:42 -0500",
-      "source": "BleepingComputer"
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "published": "Mon, 30 Nov 2026 23:23:41 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "published": "Fri, 27 Nov 2026 12:06:13 -0500",
-      "source": "BleepingComputer"
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "published": "Mon, 30 Nov 2026 22:08:52 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "published": "Fri, 27 Nov 2026 10:09:40 -0500",
-      "source": "BleepingComputer"
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "published": "Mon, 30 Nov 2026 21:32:56 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "published": "Fri, 27 Nov 2026 10:00:10 -0500",
-      "source": "BleepingComputer"
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "published": "Mon, 30 Nov 2026 20:46:38 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "published": "Fri, 27 Nov 2026 09:22:06 -0500",
-      "source": "BleepingComputer"
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "published": "Mon, 30 Nov 2026 17:53:02 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-      "published": "Fri, 27 Nov 2026 06:18:36 -0500",
-      "source": "BleepingComputer"
+      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "published": "Mon, 30 Nov 2026 17:34:14 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "published": "Fri, 27 Nov 2026 05:10:15 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-      "published": "Fri, 27 Nov 2026 04:56:36 -0500",
-      "source": "BleepingComputer"
+      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+      "published": "Mon, 30 Nov 2026 16:13:14 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
@@ -683,48 +725,6 @@
       "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
       "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
       "published": "Thu, 26 Nov 2026 16:27:25 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-      "published": "Thu, 26 Nov 2026 12:32:34 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-      "published": "Thu, 26 Nov 2026 12:14:46 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
-      "url": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
-      "published": "Thu, 26 Nov 2026 09:18:52 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-      "published": "Wed, 25 Nov 2026 18:18:54 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-      "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-      "published": "Wed, 25 Nov 2026 18:00:08 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-      "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-      "published": "Wed, 25 Nov 2026 17:21:48 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-      "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-      "published": "Wed, 25 Nov 2026 16:53:26 +0530",
       "source": "The Hacker News"
     },
     {
