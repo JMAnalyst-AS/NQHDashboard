@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:07:09.997246Z",
+  "generated_at": "2026-11-30T10:17:41.753055Z",
   "segment1": [
     {
       "title": "AU:  Hi-View Resources loses $1.64 million in cyberattack",
@@ -186,6 +186,18 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "RuneScape dev discloses breach, warns players to change passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "published": "Mon, 30 Nov 2026 05:10:14 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "published": "Mon, 30 Nov 2026 03:53:56 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
       "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
       "published": "Sun, 29 Nov 2026 10:16:42 -0500",
@@ -264,16 +276,16 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-      "published": "Fri, 27 Nov 2026 04:08:16 -0500",
-      "source": "BleepingComputer"
+      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "published": "Mon, 30 Nov 2026 14:21:11 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-      "published": "Fri, 27 Nov 2026 03:06:58 -0500",
-      "source": "BleepingComputer"
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "published": "Mon, 30 Nov 2026 11:16:07 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
@@ -381,18 +393,6 @@
       "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
       "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
       "published": "Wed, 25 Nov 2026 16:53:26 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-      "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-      "published": "Wed, 25 Nov 2026 16:13:07 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-      "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-      "published": "Wed, 25 Nov 2026 14:36:59 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,18 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "RuneScape dev discloses breach, warns players to change passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "published": "Mon, 30 Nov 2026 05:10:14 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "published": "Mon, 30 Nov 2026 03:53:56 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
       "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
       "published": "Sun, 29 Nov 2026 10:16:42 -0500",
@@ -596,16 +608,16 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-      "published": "Fri, 27 Nov 2026 04:08:16 -0500",
-      "source": "BleepingComputer"
+      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "published": "Mon, 30 Nov 2026 14:21:11 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-      "published": "Fri, 27 Nov 2026 03:06:58 -0500",
-      "source": "BleepingComputer"
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "published": "Mon, 30 Nov 2026 11:16:07 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
@@ -713,18 +725,6 @@
       "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
       "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
       "published": "Wed, 25 Nov 2026 16:53:26 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-      "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-      "published": "Wed, 25 Nov 2026 16:13:07 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-      "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-      "published": "Wed, 25 Nov 2026 14:36:59 +0530",
       "source": "The Hacker News"
     },
     {
