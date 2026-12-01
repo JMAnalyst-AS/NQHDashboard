@@ -1,6 +1,48 @@
 {
-  "generated_at": "2026-11-30T23:31:43.494821Z",
+  "generated_at": "2026-12-01T14:35:49.295573Z",
   "segment1": [
+    {
+      "title": "UK:  Home care supplier allegedly hacked, patient data leaked",
+      "url": "https://databreaches.net/2026/12/01/uk-home-care-supplier-allegedly-hacked-patient-data-leaked/",
+      "published": "Tue, 01 Dec 2026 14:11:58 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "url": "https://databreaches.net/2026/12/01/relax-anthropic-probably-didnt-break-encryption-but-it-could-pose-a-post-quantum-threat/",
+      "published": "Tue, 01 Dec 2026 13:42:12 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Fr: Bordeaux Hospital Confirms Patient-Record Data Stolen in Cyberattack",
+      "url": "https://databreaches.net/2026/12/01/fr-bordeaux-hospital-confirms-patient-record-data-stolen-in-cyberattack/",
+      "published": "Tue, 01 Dec 2026 12:56:34 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "In: Shivam Medisoft confirms extortion demand amid alleged breach of 13.6M patient records",
+      "url": "https://databreaches.net/2026/12/01/in-shivam-medisoft-confirms-extortion-demand-amid-alleged-breach-of-13-6m-patient-records/",
+      "published": "Tue, 01 Dec 2026 12:54:32 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "NL: Foundation takes Odido to court: demands at least 500 euros in compensation per victim",
+      "url": "https://databreaches.net/2026/12/01/nl-foundation-takes-odido-to-court-demands-at-least-500-euros-in-compensation-per-victim/",
+      "published": "Tue, 01 Dec 2026 12:53:48 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "HK: Privacy Commissioner urges mandatory data breach reporting after criticising large firms",
+      "url": "https://databreaches.net/2026/12/01/hk-privacy-commissioner-urges-mandatory-data-breach-reporting-after-criticising-large-firms/",
+      "published": "Tue, 01 Dec 2026 12:53:36 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Hackers Exploit Turnitin Flaws, Access Systems for 54 Days",
+      "url": "https://databreaches.net/2026/12/01/hackers-exploit-turnitin-flaws-access-systems-for-54-days/",
+      "published": "Tue, 01 Dec 2026 12:53:27 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "A transcription firm used by police, prosecutors, and tech giants exposed customer data online",
       "url": "https://databreaches.net/2026/11/30/a-transcription-firm-used-by-police-prosecutors-and-tech-giants-exposed-customer-data-online/",
@@ -17,53 +59,53 @@
       "title": "Hong Kong to revive plans to fine privacy violators, offer cybersecurity support",
       "url": "https://databreaches.net/2026/11/30/hong-kong-to-revive-plans-to-fine-privacy-violators-offer-cybersecurity-support/",
       "published": "Mon, 30 Nov 2026 13:17:30 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Buda crypto exchange says hacker accessed 190K customers’ data by guessing a password",
-      "url": "https://databreaches.net/2026/11/30/buda-crypto-exchange-says-hacker-accessed-190k-customers-data-by-guessing-a-password/",
-      "published": "Mon, 30 Nov 2026 13:17:14 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "AU:  Hi-View Resources loses $1.64 million in cyberattack",
-      "url": "https://databreaches.net/2026/11/29/au-hi-view-resources-loses-1-64-million-in-cyberattack/",
-      "published": "Mon, 30 Nov 2026 00:39:15 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Cyberattack using ‘sophisticated AI tools’ disrupts College Board registration during application season",
-      "url": "https://databreaches.net/2026/11/29/cyberattack-using-sophisticated-ai-tools-disrupts-college-board-registration-during-application-season/",
-      "published": "Mon, 30 Nov 2026 00:38:59 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Apple to block security certificates over encryption flaw affecting 59 US universities",
-      "url": "https://databreaches.net/2026/11/29/apple-to-block-security-certificates-over-encryption-flaw-affecting-59-us-universities/",
-      "published": "Mon, 30 Nov 2026 00:38:52 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack",
-      "url": "https://databreaches.net/2026/11/29/new-balance-japan-data-breach-exposes-3-74-million-customer-records-after-karte-cyberattack/",
-      "published": "Mon, 30 Nov 2026 00:38:42 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot",
-      "url": "https://databreaches.net/2026/11/28/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot/",
-      "published": "Sat, 28 Nov 2026 13:34:03 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Hong Kong’s Octopus cyberattack exposes data of nearly 30K customers and merchants",
-      "url": "https://databreaches.net/2026/11/28/hong-kongs-octopus-cyberattack-exposes-data-of-nearly-30k-customers-and-merchants/",
-      "published": "Sat, 28 Nov 2026 13:28:22 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "UK:  Home care supplier allegedly hacked, patient data leaked",
+      "url": "https://databreaches.net/2026/12/01/uk-home-care-supplier-allegedly-hacked-patient-data-leaked/",
+      "published": "Tue, 01 Dec 2026 14:11:58 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "url": "https://databreaches.net/2026/12/01/relax-anthropic-probably-didnt-break-encryption-but-it-could-pose-a-post-quantum-threat/",
+      "published": "Tue, 01 Dec 2026 13:42:12 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Fr: Bordeaux Hospital Confirms Patient-Record Data Stolen in Cyberattack",
+      "url": "https://databreaches.net/2026/12/01/fr-bordeaux-hospital-confirms-patient-record-data-stolen-in-cyberattack/",
+      "published": "Tue, 01 Dec 2026 12:56:34 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "In: Shivam Medisoft confirms extortion demand amid alleged breach of 13.6M patient records",
+      "url": "https://databreaches.net/2026/12/01/in-shivam-medisoft-confirms-extortion-demand-amid-alleged-breach-of-13-6m-patient-records/",
+      "published": "Tue, 01 Dec 2026 12:54:32 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "NL: Foundation takes Odido to court: demands at least 500 euros in compensation per victim",
+      "url": "https://databreaches.net/2026/12/01/nl-foundation-takes-odido-to-court-demands-at-least-500-euros-in-compensation-per-victim/",
+      "published": "Tue, 01 Dec 2026 12:53:48 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "HK: Privacy Commissioner urges mandatory data breach reporting after criticising large firms",
+      "url": "https://databreaches.net/2026/12/01/hk-privacy-commissioner-urges-mandatory-data-breach-reporting-after-criticising-large-firms/",
+      "published": "Tue, 01 Dec 2026 12:53:36 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Hackers Exploit Turnitin Flaws, Access Systems for 54 Days",
+      "url": "https://databreaches.net/2026/12/01/hackers-exploit-turnitin-flaws-access-systems-for-54-days/",
+      "published": "Tue, 01 Dec 2026 12:53:27 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "A transcription firm used by police, prosecutors, and tech giants exposed customer data online",
       "url": "https://databreaches.net/2026/11/30/a-transcription-firm-used-by-police-prosecutors-and-tech-giants-exposed-customer-data-online/",
       "published": "Mon, 30 Nov 2026 14:23:20 +0000",
@@ -79,48 +121,6 @@
       "title": "Hong Kong to revive plans to fine privacy violators, offer cybersecurity support",
       "url": "https://databreaches.net/2026/11/30/hong-kong-to-revive-plans-to-fine-privacy-violators-offer-cybersecurity-support/",
       "published": "Mon, 30 Nov 2026 13:17:30 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Buda crypto exchange says hacker accessed 190K customers’ data by guessing a password",
-      "url": "https://databreaches.net/2026/11/30/buda-crypto-exchange-says-hacker-accessed-190k-customers-data-by-guessing-a-password/",
-      "published": "Mon, 30 Nov 2026 13:17:14 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "AU:  Hi-View Resources loses $1.64 million in cyberattack",
-      "url": "https://databreaches.net/2026/11/29/au-hi-view-resources-loses-1-64-million-in-cyberattack/",
-      "published": "Mon, 30 Nov 2026 00:39:15 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Cyberattack using ‘sophisticated AI tools’ disrupts College Board registration during application season",
-      "url": "https://databreaches.net/2026/11/29/cyberattack-using-sophisticated-ai-tools-disrupts-college-board-registration-during-application-season/",
-      "published": "Mon, 30 Nov 2026 00:38:59 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Apple to block security certificates over encryption flaw affecting 59 US universities",
-      "url": "https://databreaches.net/2026/11/29/apple-to-block-security-certificates-over-encryption-flaw-affecting-59-us-universities/",
-      "published": "Mon, 30 Nov 2026 00:38:52 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack",
-      "url": "https://databreaches.net/2026/11/29/new-balance-japan-data-breach-exposes-3-74-million-customer-records-after-karte-cyberattack/",
-      "published": "Mon, 30 Nov 2026 00:38:42 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot",
-      "url": "https://databreaches.net/2026/11/28/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot/",
-      "published": "Sat, 28 Nov 2026 13:34:03 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Hong Kong’s Octopus cyberattack exposes data of nearly 30K customers and merchants",
-      "url": "https://databreaches.net/2026/11/28/hong-kongs-octopus-cyberattack-exposes-data-of-nearly-30k-customers-and-merchants/",
-      "published": "Sat, 28 Nov 2026 13:28:22 +0000",
       "source": "DataBreaches.Net"
     }
   ],
@@ -186,6 +186,36 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Japan's largest power company JERA hacked, operations unaffected",
+      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "published": "Tue, 01 Dec 2026 09:18:36 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "published": "Tue, 01 Dec 2026 08:08:08 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "published": "Tue, 01 Dec 2026 06:56:28 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "published": "Tue, 01 Dec 2026 05:47:28 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "published": "Tue, 01 Dec 2026 02:00:00 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "New Google Authenticator update locks iOS 27 users out of accounts",
       "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
       "published": "Mon, 30 Nov 2026 18:16:29 -0500",
@@ -246,34 +276,64 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "published": "Sun, 29 Nov 2026 10:16:42 -0500",
-      "source": "BleepingComputer"
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "published": "Tue, 01 Dec 2026 18:06:27 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "published": "Sun, 29 Nov 2026 09:20:29 -0500",
-      "source": "BleepingComputer"
+      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+      "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+      "published": "Tue, 01 Dec 2026 17:03:30 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "published": "Sat, 28 Nov 2026 12:45:59 -0500",
-      "source": "BleepingComputer"
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "published": "Tue, 01 Dec 2026 15:53:27 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "published": "Sat, 28 Nov 2026 10:32:49 -0500",
-      "source": "BleepingComputer"
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "published": "Tue, 01 Dec 2026 15:07:01 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "published": "Fri, 27 Nov 2026 14:26:04 -0500",
-      "source": "BleepingComputer"
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "published": "Tue, 01 Dec 2026 13:08:25 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+      "published": "Tue, 01 Dec 2026 11:56:48 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "published": "Tue, 01 Dec 2026 11:50:22 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+      "published": "Tue, 01 Dec 2026 10:57:31 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "published": "Tue, 01 Dec 2026 10:40:24 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "published": "Tue, 01 Dec 2026 07:59:47 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
@@ -336,64 +396,10 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "published": "Fri, 27 Nov 2026 22:06:11 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "published": "Fri, 27 Nov 2026 17:19:34 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "published": "Fri, 27 Nov 2026 16:02:18 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "published": "Fri, 27 Nov 2026 14:59:30 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "published": "Fri, 27 Nov 2026 11:34:20 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "published": "Fri, 27 Nov 2026 11:18:20 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-      "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-      "published": "Fri, 27 Nov 2026 01:09:57 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-      "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-      "published": "Thu, 26 Nov 2026 20:43:41 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-      "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-      "published": "Thu, 26 Nov 2026 16:27:55 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-      "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-      "published": "Thu, 26 Nov 2026 16:27:25 +0530",
-      "source": "The Hacker News"
+      "title": "The December Daily: Test Yourself With Our Geolocation Challenge",
+      "url": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/",
+      "published": "Tue, 01 Dec 2026 09:13:09 +0000",
+      "source": "bellingcat"
     },
     {
       "title": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
@@ -447,12 +453,6 @@
       "title": "Christy Kinahan’s UAE Residence Visa Cancelled",
       "url": "https://www.bellingcat.com/news/2026/09/19/christy-kinahans-uae-residence-visa-cancelled/",
       "published": "Sat, 19 Sep 2026 17:46:45 +0000",
-      "source": "bellingcat"
-    },
-    {
-      "title": "“A Recurring Pattern”: Civilians Paying the Price in Mali’s Drone Campaign",
-      "url": "https://www.bellingcat.com/news/2026/09/16/drone-strike-civilians-killed-aes-sahel-mali-russia-africa-corps-guilt-by-location-jeune-afrique/",
-      "published": "Wed, 16 Sep 2026 16:04:19 +0000",
       "source": "bellingcat"
     }
   ],
@@ -518,6 +518,36 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Japan's largest power company JERA hacked, operations unaffected",
+      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "published": "Tue, 01 Dec 2026 09:18:36 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "published": "Tue, 01 Dec 2026 08:08:08 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "published": "Tue, 01 Dec 2026 06:56:28 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "published": "Tue, 01 Dec 2026 05:47:28 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "published": "Tue, 01 Dec 2026 02:00:00 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "New Google Authenticator update locks iOS 27 users out of accounts",
       "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
       "published": "Mon, 30 Nov 2026 18:16:29 -0500",
@@ -578,34 +608,64 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "published": "Sun, 29 Nov 2026 10:16:42 -0500",
-      "source": "BleepingComputer"
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "published": "Tue, 01 Dec 2026 18:06:27 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "published": "Sun, 29 Nov 2026 09:20:29 -0500",
-      "source": "BleepingComputer"
+      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+      "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+      "published": "Tue, 01 Dec 2026 17:03:30 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "published": "Sat, 28 Nov 2026 12:45:59 -0500",
-      "source": "BleepingComputer"
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "published": "Tue, 01 Dec 2026 15:53:27 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "published": "Sat, 28 Nov 2026 10:32:49 -0500",
-      "source": "BleepingComputer"
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "published": "Tue, 01 Dec 2026 15:07:01 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "published": "Fri, 27 Nov 2026 14:26:04 -0500",
-      "source": "BleepingComputer"
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "published": "Tue, 01 Dec 2026 13:08:25 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+      "published": "Tue, 01 Dec 2026 11:56:48 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "published": "Tue, 01 Dec 2026 11:50:22 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+      "published": "Tue, 01 Dec 2026 10:57:31 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "published": "Tue, 01 Dec 2026 10:40:24 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "published": "Tue, 01 Dec 2026 07:59:47 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
@@ -668,64 +728,10 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "published": "Fri, 27 Nov 2026 22:06:11 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "published": "Fri, 27 Nov 2026 17:19:34 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "published": "Fri, 27 Nov 2026 16:02:18 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "published": "Fri, 27 Nov 2026 14:59:30 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "published": "Fri, 27 Nov 2026 11:34:20 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "published": "Fri, 27 Nov 2026 11:18:20 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-      "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-      "published": "Fri, 27 Nov 2026 01:09:57 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-      "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-      "published": "Thu, 26 Nov 2026 20:43:41 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-      "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-      "published": "Thu, 26 Nov 2026 16:27:55 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-      "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-      "published": "Thu, 26 Nov 2026 16:27:25 +0530",
-      "source": "The Hacker News"
+      "title": "The December Daily: Test Yourself With Our Geolocation Challenge",
+      "url": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/",
+      "published": "Tue, 01 Dec 2026 09:13:09 +0000",
+      "source": "bellingcat"
     },
     {
       "title": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
@@ -779,12 +785,6 @@
       "title": "Christy Kinahan’s UAE Residence Visa Cancelled",
       "url": "https://www.bellingcat.com/news/2026/09/19/christy-kinahans-uae-residence-visa-cancelled/",
       "published": "Sat, 19 Sep 2026 17:46:45 +0000",
-      "source": "bellingcat"
-    },
-    {
-      "title": "“A Recurring Pattern”: Civilians Paying the Price in Mali’s Drone Campaign",
-      "url": "https://www.bellingcat.com/news/2026/09/16/drone-strike-civilians-killed-aes-sahel-mali-russia-africa-corps-guilt-by-location-jeune-afrique/",
-      "published": "Wed, 16 Sep 2026 16:04:19 +0000",
       "source": "bellingcat"
     }
   ]
