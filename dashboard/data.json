@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:35:49.295573Z",
+  "generated_at": "2026-12-02T12:53:14.006849Z",
   "segment1": [
     {
       "title": "UK:  Home care supplier allegedly hacked, patient data leaked",
@@ -186,6 +186,66 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "HPE warns of hardcoded credentials in Networking COP platform",
+      "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+      "published": "Wed, 02 Dec 2026 06:31:04 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "FBI warns of scammers impersonating European venture capitalists",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+      "published": "Wed, 02 Dec 2026 05:16:28 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Google upgrades Android security and scam protection features",
+      "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+      "published": "Wed, 02 Dec 2026 03:54:02 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "published": "Tue, 01 Dec 2026 16:59:05 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "published": "Tue, 01 Dec 2026 15:35:25 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "published": "Tue, 01 Dec 2026 14:59:41 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "published": "Tue, 01 Dec 2026 13:07:57 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "published": "Tue, 01 Dec 2026 12:50:15 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "published": "Tue, 01 Dec 2026 11:10:33 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Why the Service Desk Must Rethink Identity Verification",
+      "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "published": "Tue, 01 Dec 2026 10:01:11 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Japan's largest power company JERA hacked, operations unaffected",
       "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
       "published": "Tue, 01 Dec 2026 09:18:36 -0500",
@@ -216,64 +276,40 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-      "published": "Mon, 30 Nov 2026 18:16:29 -0500",
-      "source": "BleepingComputer"
+      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+      "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+      "published": "Wed, 02 Dec 2026 17:00:00 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Turnitin confirms student data exposed in education platform breach",
-      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-      "published": "Mon, 30 Nov 2026 16:26:26 -0500",
-      "source": "BleepingComputer"
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "published": "Wed, 02 Dec 2026 14:56:17 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-      "published": "Mon, 30 Nov 2026 15:18:59 -0500",
-      "source": "BleepingComputer"
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "published": "Wed, 02 Dec 2026 11:52:12 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "published": "Mon, 30 Nov 2026 11:20:14 -0500",
-      "source": "BleepingComputer"
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "published": "Tue, 01 Dec 2026 22:20:26 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "AI agents can cut security corners—and you wouldn’t even notice",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "published": "Mon, 30 Nov 2026 10:01:11 -0500",
-      "source": "BleepingComputer"
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "published": "Tue, 01 Dec 2026 22:01:45 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-      "published": "Mon, 30 Nov 2026 08:08:08 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-      "published": "Mon, 30 Nov 2026 07:39:54 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Com group leader gets 14.5 years for blackmailing young girls",
-      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-      "published": "Mon, 30 Nov 2026 06:24:10 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-      "published": "Mon, 30 Nov 2026 05:10:14 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
-      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-      "published": "Mon, 30 Nov 2026 03:53:56 -0500",
-      "source": "BleepingComputer"
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "published": "Tue, 01 Dec 2026 21:10:23 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
@@ -357,42 +393,6 @@
       "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
       "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
       "published": "Mon, 30 Nov 2026 20:46:38 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "published": "Mon, 30 Nov 2026 17:53:02 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "published": "Mon, 30 Nov 2026 17:34:14 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "published": "Mon, 30 Nov 2026 16:13:14 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "published": "Mon, 30 Nov 2026 14:21:11 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "published": "Mon, 30 Nov 2026 11:16:07 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "published": "Sat, 28 Nov 2026 13:38:11 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,66 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "HPE warns of hardcoded credentials in Networking COP platform",
+      "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+      "published": "Wed, 02 Dec 2026 06:31:04 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "FBI warns of scammers impersonating European venture capitalists",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+      "published": "Wed, 02 Dec 2026 05:16:28 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Google upgrades Android security and scam protection features",
+      "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+      "published": "Wed, 02 Dec 2026 03:54:02 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "published": "Tue, 01 Dec 2026 16:59:05 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "published": "Tue, 01 Dec 2026 15:35:25 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "published": "Tue, 01 Dec 2026 14:59:41 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "published": "Tue, 01 Dec 2026 13:07:57 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "published": "Tue, 01 Dec 2026 12:50:15 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "published": "Tue, 01 Dec 2026 11:10:33 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Why the Service Desk Must Rethink Identity Verification",
+      "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "published": "Tue, 01 Dec 2026 10:01:11 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Japan's largest power company JERA hacked, operations unaffected",
       "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
       "published": "Tue, 01 Dec 2026 09:18:36 -0500",
@@ -548,64 +608,40 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-      "published": "Mon, 30 Nov 2026 18:16:29 -0500",
-      "source": "BleepingComputer"
+      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+      "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+      "published": "Wed, 02 Dec 2026 17:00:00 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Turnitin confirms student data exposed in education platform breach",
-      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-      "published": "Mon, 30 Nov 2026 16:26:26 -0500",
-      "source": "BleepingComputer"
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "published": "Wed, 02 Dec 2026 14:56:17 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-      "published": "Mon, 30 Nov 2026 15:18:59 -0500",
-      "source": "BleepingComputer"
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "published": "Wed, 02 Dec 2026 11:52:12 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "published": "Mon, 30 Nov 2026 11:20:14 -0500",
-      "source": "BleepingComputer"
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "published": "Tue, 01 Dec 2026 22:20:26 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "AI agents can cut security corners—and you wouldn’t even notice",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "published": "Mon, 30 Nov 2026 10:01:11 -0500",
-      "source": "BleepingComputer"
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "published": "Tue, 01 Dec 2026 22:01:45 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-      "published": "Mon, 30 Nov 2026 08:08:08 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-      "published": "Mon, 30 Nov 2026 07:39:54 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Com group leader gets 14.5 years for blackmailing young girls",
-      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-      "published": "Mon, 30 Nov 2026 06:24:10 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-      "published": "Mon, 30 Nov 2026 05:10:14 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
-      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-      "published": "Mon, 30 Nov 2026 03:53:56 -0500",
-      "source": "BleepingComputer"
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "published": "Tue, 01 Dec 2026 21:10:23 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
@@ -689,42 +725,6 @@
       "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
       "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
       "published": "Mon, 30 Nov 2026 20:46:38 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "published": "Mon, 30 Nov 2026 17:53:02 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "published": "Mon, 30 Nov 2026 17:34:14 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "published": "Mon, 30 Nov 2026 16:13:14 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "published": "Mon, 30 Nov 2026 14:21:11 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "published": "Mon, 30 Nov 2026 11:16:07 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "published": "Sat, 28 Nov 2026 13:38:11 +0530",
       "source": "The Hacker News"
     },
     {
