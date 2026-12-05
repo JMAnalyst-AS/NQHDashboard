@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-05T17:46:27.194994Z",
+  "generated_at": "2026-12-05T23:51:59.871490Z",
   "segment1": [
+    {
+      "title": "Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records",
+      "url": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/",
+      "published": "Sat, 05 Dec 2026 22:03:13 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Hong Kong accounting body data breach exposes 110,000 people’s records",
+      "url": "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/",
+      "published": "Sat, 05 Dec 2026 18:35:57 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "DOJ Moves to Weaken Journalists’ Protections",
       "url": "https://databreaches.net/2026/12/04/doj-moves-to-weaken-journalists-protections/",
@@ -47,23 +59,23 @@
       "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
       "url": "https://databreaches.net/2026/12/04/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack/",
       "published": "Fri, 04 Dec 2026 13:55:08 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "AU: Monash IVF cyberattack exposes sensitive patient data, risks financial data theft",
-      "url": "https://databreaches.net/2026/12/04/au-monash-ivf-cyberattack-exposes-sensitive-patient-data-risks-financial-data-theft/",
-      "published": "Fri, 04 Dec 2026 13:54:49 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Roche activates security measures after alleged cyber attack",
-      "url": "https://databreaches.net/2026/12/04/roche-activates-security-measures-after-alleged-cyber-attack/",
-      "published": "Fri, 04 Dec 2026 13:19:49 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records",
+      "url": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/",
+      "published": "Sat, 05 Dec 2026 22:03:13 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Hong Kong accounting body data breach exposes 110,000 people’s records",
+      "url": "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/",
+      "published": "Sat, 05 Dec 2026 18:35:57 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "DOJ Moves to Weaken Journalists’ Protections",
       "url": "https://databreaches.net/2026/12/04/doj-moves-to-weaken-journalists-protections/",
       "published": "Sat, 05 Dec 2026 02:48:08 +0000",
@@ -109,18 +121,6 @@
       "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
       "url": "https://databreaches.net/2026/12/04/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack/",
       "published": "Fri, 04 Dec 2026 13:55:08 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "AU: Monash IVF cyberattack exposes sensitive patient data, risks financial data theft",
-      "url": "https://databreaches.net/2026/12/04/au-monash-ivf-cyberattack-exposes-sensitive-patient-data-risks-financial-data-theft/",
-      "published": "Fri, 04 Dec 2026 13:54:49 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Roche activates security measures after alleged cyber attack",
-      "url": "https://databreaches.net/2026/12/04/roche-activates-security-measures-after-alleged-cyber-attack/",
-      "published": "Fri, 04 Dec 2026 13:19:49 +0000",
       "source": "DataBreaches.Net"
     }
   ],
@@ -184,6 +184,18 @@
       "url": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
       "published": "Wed, 14 Oct 2026 14:22:49 +0000",
       "source": "Krebs on Security"
+    },
+    {
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "published": "Sat, 05 Dec 2026 15:33:30 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "published": "Sat, 05 Dec 2026 14:29:11 -0500",
+      "source": "BleepingComputer"
     },
     {
       "title": "GL.iNet admits using reverse shells on routers during breach response",
@@ -264,16 +276,16 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-      "published": "Thu, 03 Dec 2026 17:14:03 -0500",
-      "source": "BleepingComputer"
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "published": "Sat, 05 Dec 2026 23:42:30 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-      "published": "Thu, 03 Dec 2026 16:39:06 -0500",
-      "source": "BleepingComputer"
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "published": "Sat, 05 Dec 2026 22:58:53 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -381,18 +393,6 @@
       "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
       "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
       "published": "Thu, 03 Dec 2026 19:43:09 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-      "published": "Thu, 03 Dec 2026 18:04:55 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Patches Take Weeks, Here's What to Do Until Then",
-      "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-      "published": "Thu, 03 Dec 2026 17:33:32 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,18 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "published": "Sat, 05 Dec 2026 15:33:30 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "published": "Sat, 05 Dec 2026 14:29:11 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "GL.iNet admits using reverse shells on routers during breach response",
       "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
       "published": "Sat, 05 Dec 2026 10:05:15 -0500",
@@ -596,16 +608,16 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-      "published": "Thu, 03 Dec 2026 17:14:03 -0500",
-      "source": "BleepingComputer"
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "published": "Sat, 05 Dec 2026 23:42:30 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-      "published": "Thu, 03 Dec 2026 16:39:06 -0500",
-      "source": "BleepingComputer"
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "published": "Sat, 05 Dec 2026 22:58:53 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -713,18 +725,6 @@
       "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
       "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
       "published": "Thu, 03 Dec 2026 19:43:09 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-      "published": "Thu, 03 Dec 2026 18:04:55 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Patches Take Weeks, Here's What to Do Until Then",
-      "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-      "published": "Thu, 03 Dec 2026 17:33:32 +0530",
       "source": "The Hacker News"
     },
     {
