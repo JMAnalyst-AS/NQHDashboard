@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-05T00:40:27.989671Z",
+  "generated_at": "2026-12-05T08:48:24.366514Z",
   "segment1": [
+    {
+      "title": "DOJ Moves to Weaken Journalists’ Protections",
+      "url": "https://databreaches.net/2026/12/04/doj-moves-to-weaken-journalists-protections/",
+      "published": "Sat, 05 Dec 2026 02:48:08 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "ZA: Regulator Orders SASSA to Destroy 7.15 Million Records",
       "url": "https://databreaches.net/2026/12/04/za-regulator-orders-sassa-to-destroy-7-15-million-records/",
@@ -53,17 +59,17 @@
       "title": "Roche activates security measures after alleged cyber attack",
       "url": "https://databreaches.net/2026/12/04/roche-activates-security-measures-after-alleged-cyber-attack/",
       "published": "Fri, 04 Dec 2026 13:19:49 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "HHS’ Office for Civil Rights Settles Ransomware Investigation of Electrostim Medical Services, Inc.",
-      "url": "https://databreaches.net/2026/12/03/hhs-office-for-civil-rights-settles-ransomware-investigation-of-electrostim-medical-services-inc/",
-      "published": "Thu, 03 Dec 2026 21:16:13 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "DOJ Moves to Weaken Journalists’ Protections",
+      "url": "https://databreaches.net/2026/12/04/doj-moves-to-weaken-journalists-protections/",
+      "published": "Sat, 05 Dec 2026 02:48:08 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "ZA: Regulator Orders SASSA to Destroy 7.15 Million Records",
       "url": "https://databreaches.net/2026/12/04/za-regulator-orders-sassa-to-destroy-7-15-million-records/",
       "published": "Fri, 04 Dec 2026 23:50:41 +0000",
@@ -115,12 +121,6 @@
       "title": "Roche activates security measures after alleged cyber attack",
       "url": "https://databreaches.net/2026/12/04/roche-activates-security-measures-after-alleged-cyber-attack/",
       "published": "Fri, 04 Dec 2026 13:19:49 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "HHS’ Office for Civil Rights Settles Ransomware Investigation of Electrostim Medical Services, Inc.",
-      "url": "https://databreaches.net/2026/12/03/hhs-office-for-civil-rights-settles-ransomware-investigation-of-electrostim-medical-services-inc/",
-      "published": "Thu, 03 Dec 2026 21:16:13 +0000",
       "source": "DataBreaches.Net"
     }
   ],
@@ -276,6 +276,18 @@
       "source": "BleepingComputer"
     },
     {
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "published": "Sat, 05 Dec 2026 11:25:22 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "published": "Sat, 05 Dec 2026 11:21:09 +0530",
+      "source": "The Hacker News"
+    },
+    {
       "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
       "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
       "published": "Fri, 04 Dec 2026 21:46:11 +0530",
@@ -381,18 +393,6 @@
       "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
       "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
       "published": "Thu, 03 Dec 2026 14:26:46 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-      "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-      "published": "Thu, 03 Dec 2026 12:33:36 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-      "published": "Thu, 03 Dec 2026 12:14:42 +0530",
       "source": "The Hacker News"
     },
     {
@@ -608,6 +608,18 @@
       "source": "BleepingComputer"
     },
     {
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "published": "Sat, 05 Dec 2026 11:25:22 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "published": "Sat, 05 Dec 2026 11:21:09 +0530",
+      "source": "The Hacker News"
+    },
+    {
       "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
       "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
       "published": "Fri, 04 Dec 2026 21:46:11 +0530",
@@ -713,18 +725,6 @@
       "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
       "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
       "published": "Thu, 03 Dec 2026 14:26:46 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-      "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-      "published": "Thu, 03 Dec 2026 12:33:36 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-      "published": "Thu, 03 Dec 2026 12:14:42 +0530",
       "source": "The Hacker News"
     },
     {
