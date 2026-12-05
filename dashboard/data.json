@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:48:24.366514Z",
+  "generated_at": "2026-12-05T17:46:27.194994Z",
   "segment1": [
     {
       "title": "DOJ Moves to Weaken Journalists’ Protections",
@@ -186,6 +186,18 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "published": "Sat, 05 Dec 2026 10:05:15 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "published": "Sat, 05 Dec 2026 09:10:19 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "G.SKILL website hacked to distribute malware in software downloads",
       "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
       "published": "Fri, 04 Dec 2026 16:56:42 -0500",
@@ -264,16 +276,22 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-      "published": "Thu, 03 Dec 2026 16:04:26 -0500",
-      "source": "BleepingComputer"
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "published": "Sat, 05 Dec 2026 16:47:01 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "published": "Thu, 03 Dec 2026 14:21:39 -0500",
-      "source": "BleepingComputer"
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "published": "Sat, 05 Dec 2026 16:46:48 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "published": "Sat, 05 Dec 2026 16:34:59 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
@@ -309,12 +327,6 @@
       "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
       "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
       "published": "Fri, 04 Dec 2026 16:31:47 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "published": "Fri, 04 Dec 2026 15:26:39 +0530",
       "source": "The Hacker News"
     },
     {
@@ -384,16 +396,10 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "published": "Thu, 03 Dec 2026 15:03:45 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-      "published": "Thu, 03 Dec 2026 14:26:46 +0530",
-      "source": "The Hacker News"
+      "title": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
+      "url": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/",
+      "published": "Sat, 05 Dec 2026 15:58:33 +0000",
+      "source": "bellingcat"
     },
     {
       "title": "The December Daily: Test Yourself With Our Geolocation Challenge",
@@ -447,12 +453,6 @@
       "title": "Viral Google Maps Images Shared Widely This Week Show Gaza Ruins. We Obtained More Recent Satellite Imagery",
       "url": "https://www.bellingcat.com/news/middle-east/2026/10/01/viral-google-maps-images-shared-widely-this-week-show-gaza-ruins-we-obtained-more-recent-satellite-imagery/",
       "published": "Thu, 01 Oct 2026 13:46:03 +0000",
-      "source": "bellingcat"
-    },
-    {
-      "title": "Christy Kinahan’s UAE Residence Visa Cancelled",
-      "url": "https://www.bellingcat.com/news/2026/09/19/christy-kinahans-uae-residence-visa-cancelled/",
-      "published": "Sat, 19 Sep 2026 17:46:45 +0000",
       "source": "bellingcat"
     }
   ],
@@ -518,6 +518,18 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "published": "Sat, 05 Dec 2026 10:05:15 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "published": "Sat, 05 Dec 2026 09:10:19 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "G.SKILL website hacked to distribute malware in software downloads",
       "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
       "published": "Fri, 04 Dec 2026 16:56:42 -0500",
@@ -596,16 +608,22 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-      "published": "Thu, 03 Dec 2026 16:04:26 -0500",
-      "source": "BleepingComputer"
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "published": "Sat, 05 Dec 2026 16:47:01 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "published": "Thu, 03 Dec 2026 14:21:39 -0500",
-      "source": "BleepingComputer"
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "published": "Sat, 05 Dec 2026 16:46:48 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "published": "Sat, 05 Dec 2026 16:34:59 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
@@ -641,12 +659,6 @@
       "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
       "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
       "published": "Fri, 04 Dec 2026 16:31:47 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "published": "Fri, 04 Dec 2026 15:26:39 +0530",
       "source": "The Hacker News"
     },
     {
@@ -716,16 +728,10 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "published": "Thu, 03 Dec 2026 15:03:45 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-      "published": "Thu, 03 Dec 2026 14:26:46 +0530",
-      "source": "The Hacker News"
+      "title": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
+      "url": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/",
+      "published": "Sat, 05 Dec 2026 15:58:33 +0000",
+      "source": "bellingcat"
     },
     {
       "title": "The December Daily: Test Yourself With Our Geolocation Challenge",
@@ -779,12 +785,6 @@
       "title": "Viral Google Maps Images Shared Widely This Week Show Gaza Ruins. We Obtained More Recent Satellite Imagery",
       "url": "https://www.bellingcat.com/news/middle-east/2026/10/01/viral-google-maps-images-shared-widely-this-week-show-gaza-ruins-we-obtained-more-recent-satellite-imagery/",
       "published": "Thu, 01 Oct 2026 13:46:03 +0000",
-      "source": "bellingcat"
-    },
-    {
-      "title": "Christy Kinahan’s UAE Residence Visa Cancelled",
-      "url": "https://www.bellingcat.com/news/2026/09/19/christy-kinahans-uae-residence-visa-cancelled/",
-      "published": "Sat, 19 Sep 2026 17:46:45 +0000",
       "source": "bellingcat"
     }
   ]
