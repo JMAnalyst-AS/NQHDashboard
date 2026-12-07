@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-07T04:00:55.791293Z",
+  "generated_at": "2026-12-07T15:58:03.649345Z",
   "segment1": [
+    {
+      "title": "DoorDash data breach leaks over 273M customers’ addresses",
+      "url": "https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/",
+      "published": "Mon, 07 Dec 2026 14:44:52 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
       "url": "https://databreaches.net/2026/12/06/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks/",
@@ -53,17 +59,17 @@
       "title": "IT: Mooney confirms hacker attack, says no ransom was paid",
       "url": "https://databreaches.net/2026/12/06/it-mooney-confirms-hacker-attack-says-no-ransom-was-paid/",
       "published": "Sun, 06 Dec 2026 12:43:32 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records",
-      "url": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/",
-      "published": "Sat, 05 Dec 2026 22:03:13 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "DoorDash data breach leaks over 273M customers’ addresses",
+      "url": "https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/",
+      "published": "Mon, 07 Dec 2026 14:44:52 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
       "url": "https://databreaches.net/2026/12/06/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks/",
       "published": "Mon, 07 Dec 2026 01:42:03 +0000",
@@ -115,12 +121,6 @@
       "title": "IT: Mooney confirms hacker attack, says no ransom was paid",
       "url": "https://databreaches.net/2026/12/06/it-mooney-confirms-hacker-attack-says-no-ransom-was-paid/",
       "published": "Sun, 06 Dec 2026 12:43:32 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records",
-      "url": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/",
-      "published": "Sat, 05 Dec 2026 22:03:13 +0000",
       "source": "DataBreaches.Net"
     }
   ],
@@ -186,6 +186,42 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "published": "Mon, 07 Dec 2026 10:00:10 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "published": "Mon, 07 Dec 2026 09:51:42 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "published": "Mon, 07 Dec 2026 07:21:42 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "published": "Mon, 07 Dec 2026 06:18:27 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "published": "Mon, 07 Dec 2026 04:34:17 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "published": "Mon, 07 Dec 2026 03:30:41 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
       "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
       "published": "Sun, 06 Dec 2026 16:27:55 -0500",
@@ -240,40 +276,40 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "published": "Fri, 04 Dec 2026 16:56:42 -0500",
-      "source": "BleepingComputer"
+      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+      "published": "Mon, 07 Dec 2026 19:14:30 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "published": "Fri, 04 Dec 2026 14:18:19 -0500",
-      "source": "BleepingComputer"
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "published": "Mon, 07 Dec 2026 18:26:26 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "published": "Fri, 04 Dec 2026 13:09:49 -0500",
-      "source": "BleepingComputer"
+      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+      "published": "Mon, 07 Dec 2026 17:09:40 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "published": "Fri, 04 Dec 2026 10:00:10 -0500",
-      "source": "BleepingComputer"
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "published": "Mon, 07 Dec 2026 13:58:10 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "published": "Fri, 04 Dec 2026 09:15:23 -0500",
-      "source": "BleepingComputer"
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "published": "Mon, 07 Dec 2026 11:46:21 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "published": "Fri, 04 Dec 2026 08:05:24 -0500",
-      "source": "BleepingComputer"
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "published": "Mon, 07 Dec 2026 11:12:14 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
@@ -357,42 +393,6 @@
       "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
       "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
       "published": "Fri, 04 Dec 2026 09:49:14 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "published": "Thu, 03 Dec 2026 23:53:43 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-      "published": "Thu, 03 Dec 2026 23:15:35 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-      "published": "Thu, 03 Dec 2026 23:13:10 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-      "published": "Thu, 03 Dec 2026 22:54:41 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "published": "Thu, 03 Dec 2026 22:34:49 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "published": "Thu, 03 Dec 2026 19:43:09 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,42 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "published": "Mon, 07 Dec 2026 10:00:10 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "published": "Mon, 07 Dec 2026 09:51:42 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "published": "Mon, 07 Dec 2026 07:21:42 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "published": "Mon, 07 Dec 2026 06:18:27 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "published": "Mon, 07 Dec 2026 04:34:17 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "published": "Mon, 07 Dec 2026 03:30:41 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
       "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
       "published": "Sun, 06 Dec 2026 16:27:55 -0500",
@@ -572,40 +608,40 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "published": "Fri, 04 Dec 2026 16:56:42 -0500",
-      "source": "BleepingComputer"
+      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+      "published": "Mon, 07 Dec 2026 19:14:30 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "published": "Fri, 04 Dec 2026 14:18:19 -0500",
-      "source": "BleepingComputer"
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "published": "Mon, 07 Dec 2026 18:26:26 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "published": "Fri, 04 Dec 2026 13:09:49 -0500",
-      "source": "BleepingComputer"
+      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+      "published": "Mon, 07 Dec 2026 17:09:40 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "published": "Fri, 04 Dec 2026 10:00:10 -0500",
-      "source": "BleepingComputer"
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "published": "Mon, 07 Dec 2026 13:58:10 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "published": "Fri, 04 Dec 2026 09:15:23 -0500",
-      "source": "BleepingComputer"
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "published": "Mon, 07 Dec 2026 11:46:21 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "published": "Fri, 04 Dec 2026 08:05:24 -0500",
-      "source": "BleepingComputer"
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "published": "Mon, 07 Dec 2026 11:12:14 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
@@ -689,42 +725,6 @@
       "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
       "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
       "published": "Fri, 04 Dec 2026 09:49:14 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "published": "Thu, 03 Dec 2026 23:53:43 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-      "published": "Thu, 03 Dec 2026 23:15:35 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-      "published": "Thu, 03 Dec 2026 23:13:10 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-      "published": "Thu, 03 Dec 2026 22:54:41 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "published": "Thu, 03 Dec 2026 22:34:49 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "published": "Thu, 03 Dec 2026 19:43:09 +0530",
       "source": "The Hacker News"
     },
     {
