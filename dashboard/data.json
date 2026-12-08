@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-07T15:58:03.649345Z",
+  "generated_at": "2026-12-08T04:54:45.791424Z",
   "segment1": [
+    {
+      "title": "UN Refugee Agency says 660,000 impacted by data breach",
+      "url": "https://databreaches.net/2026/12/07/un-refugee-agency-says-660000-impacted-by-data-breach/",
+      "published": "Mon, 07 Dec 2026 19:17:05 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "RedWire: a new group that has been hitting health systems",
+      "url": "https://databreaches.net/2026/12/07/redwire-a-new-group-that-has-been-hitting-health-systems/",
+      "published": "Mon, 07 Dec 2026 17:12:54 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "DoorDash data breach leaks over 273M customers’ addresses",
       "url": "https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/",
@@ -47,23 +59,23 @@
       "title": "Japanese artist bait hackers with 600 million fake identities",
       "url": "https://databreaches.net/2026/12/06/japanese-artist-bait-hackers-with-600-million-fake-identities/",
       "published": "Sun, 06 Dec 2026 12:44:02 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "KR: Personal data of nearly 14,000 prosecution employees leaked through welfare website breach",
-      "url": "https://databreaches.net/2026/12/06/kr-personal-data-of-nearly-14000-prosecution-employees-leaked-through-welfare-website-breach/",
-      "published": "Sun, 06 Dec 2026 12:43:54 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "IT: Mooney confirms hacker attack, says no ransom was paid",
-      "url": "https://databreaches.net/2026/12/06/it-mooney-confirms-hacker-attack-says-no-ransom-was-paid/",
-      "published": "Sun, 06 Dec 2026 12:43:32 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "UN Refugee Agency says 660,000 impacted by data breach",
+      "url": "https://databreaches.net/2026/12/07/un-refugee-agency-says-660000-impacted-by-data-breach/",
+      "published": "Mon, 07 Dec 2026 19:17:05 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "RedWire: a new group that has been hitting health systems",
+      "url": "https://databreaches.net/2026/12/07/redwire-a-new-group-that-has-been-hitting-health-systems/",
+      "published": "Mon, 07 Dec 2026 17:12:54 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "DoorDash data breach leaks over 273M customers’ addresses",
       "url": "https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/",
       "published": "Mon, 07 Dec 2026 14:44:52 +0000",
@@ -109,18 +121,6 @@
       "title": "Japanese artist bait hackers with 600 million fake identities",
       "url": "https://databreaches.net/2026/12/06/japanese-artist-bait-hackers-with-600-million-fake-identities/",
       "published": "Sun, 06 Dec 2026 12:44:02 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "KR: Personal data of nearly 14,000 prosecution employees leaked through welfare website breach",
-      "url": "https://databreaches.net/2026/12/06/kr-personal-data-of-nearly-14000-prosecution-employees-leaked-through-welfare-website-breach/",
-      "published": "Sun, 06 Dec 2026 12:43:54 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "IT: Mooney confirms hacker attack, says no ransom was paid",
-      "url": "https://databreaches.net/2026/12/06/it-mooney-confirms-hacker-attack-says-no-ransom-was-paid/",
-      "published": "Sun, 06 Dec 2026 12:43:32 +0000",
       "source": "DataBreaches.Net"
     }
   ],
@@ -186,6 +186,36 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "published": "Mon, 07 Dec 2026 20:25:53 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "published": "Mon, 07 Dec 2026 17:32:02 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "published": "Mon, 07 Dec 2026 17:15:18 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "published": "Mon, 07 Dec 2026 15:30:40 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "published": "Mon, 07 Dec 2026 13:25:28 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
       "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
       "published": "Mon, 07 Dec 2026 10:00:10 -0500",
@@ -210,8 +240,8 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
       "published": "Mon, 07 Dec 2026 04:34:17 -0500",
       "source": "BleepingComputer"
     },
@@ -246,34 +276,16 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-      "published": "Sun, 06 Dec 2026 10:13:25 -0500",
-      "source": "BleepingComputer"
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "published": "Mon, 07 Dec 2026 23:20:04 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "published": "Sat, 05 Dec 2026 15:33:30 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "published": "Sat, 05 Dec 2026 14:29:11 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "published": "Sat, 05 Dec 2026 10:05:15 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-      "published": "Sat, 05 Dec 2026 09:10:19 -0500",
-      "source": "BleepingComputer"
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "published": "Mon, 07 Dec 2026 21:42:42 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
@@ -381,18 +393,6 @@
       "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
       "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
       "published": "Fri, 04 Dec 2026 12:56:58 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "published": "Fri, 04 Dec 2026 12:38:57 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "published": "Fri, 04 Dec 2026 09:49:14 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,36 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "published": "Mon, 07 Dec 2026 20:25:53 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "published": "Mon, 07 Dec 2026 17:32:02 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "published": "Mon, 07 Dec 2026 17:15:18 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "published": "Mon, 07 Dec 2026 15:30:40 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "published": "Mon, 07 Dec 2026 13:25:28 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
       "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
       "published": "Mon, 07 Dec 2026 10:00:10 -0500",
@@ -542,8 +572,8 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
       "published": "Mon, 07 Dec 2026 04:34:17 -0500",
       "source": "BleepingComputer"
     },
@@ -578,34 +608,16 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-      "published": "Sun, 06 Dec 2026 10:13:25 -0500",
-      "source": "BleepingComputer"
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "published": "Mon, 07 Dec 2026 23:20:04 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "published": "Sat, 05 Dec 2026 15:33:30 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "published": "Sat, 05 Dec 2026 14:29:11 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "published": "Sat, 05 Dec 2026 10:05:15 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-      "published": "Sat, 05 Dec 2026 09:10:19 -0500",
-      "source": "BleepingComputer"
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "published": "Mon, 07 Dec 2026 21:42:42 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
@@ -713,18 +725,6 @@
       "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
       "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
       "published": "Fri, 04 Dec 2026 12:56:58 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "published": "Fri, 04 Dec 2026 12:38:57 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "published": "Fri, 04 Dec 2026 09:49:14 +0530",
       "source": "The Hacker News"
     },
     {
