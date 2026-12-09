@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:59:50.408010Z",
+  "generated_at": "2026-12-09T14:39:15.471867Z",
   "segment1": [
     {
       "title": "FR: Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
@@ -186,6 +186,42 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+      "published": "Wed, 09 Dec 2026 06:56:28 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "published": "Wed, 09 Dec 2026 06:00:00 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+      "published": "Wed, 09 Dec 2026 05:50:25 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Microsoft fixes boot issues caused by recent Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+      "published": "Wed, 09 Dec 2026 04:44:22 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "published": "Wed, 09 Dec 2026 04:00:37 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+      "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+      "published": "Wed, 09 Dec 2026 03:25:38 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
       "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
       "published": "Tue, 08 Dec 2026 17:56:57 -0500",
@@ -240,40 +276,58 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-      "published": "Tue, 08 Dec 2026 11:41:24 -0500",
-      "source": "BleepingComputer"
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "published": "Wed, 09 Dec 2026 18:10:00 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-      "published": "Tue, 08 Dec 2026 10:01:11 -0500",
-      "source": "BleepingComputer"
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "published": "Wed, 09 Dec 2026 17:00:00 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-      "published": "Tue, 08 Dec 2026 06:35:20 -0500",
-      "source": "BleepingComputer"
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "published": "Wed, 09 Dec 2026 16:56:24 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Australia Post discloses data breach affecting 5 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-      "published": "Tue, 08 Dec 2026 04:57:06 -0500",
-      "source": "BleepingComputer"
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "published": "Wed, 09 Dec 2026 16:37:42 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Woolworths shuts down website, online shopping after new breach",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-      "published": "Tue, 08 Dec 2026 03:38:40 -0500",
-      "source": "BleepingComputer"
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "published": "Wed, 09 Dec 2026 12:34:21 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-      "published": "Tue, 08 Dec 2026 02:36:09 -0500",
-      "source": "BleepingComputer"
+      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+      "published": "Wed, 09 Dec 2026 12:12:54 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+      "published": "Wed, 09 Dec 2026 11:52:36 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+      "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+      "published": "Wed, 09 Dec 2026 11:52:09 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "published": "Wed, 09 Dec 2026 10:22:38 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
@@ -339,60 +393,6 @@
       "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
       "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
       "published": "Mon, 07 Dec 2026 21:42:42 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-      "published": "Mon, 07 Dec 2026 19:14:30 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "published": "Mon, 07 Dec 2026 18:26:26 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "published": "Mon, 07 Dec 2026 17:09:40 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "published": "Mon, 07 Dec 2026 13:58:10 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-      "published": "Mon, 07 Dec 2026 11:46:21 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "published": "Mon, 07 Dec 2026 11:12:14 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "published": "Sat, 05 Dec 2026 23:42:30 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "published": "Sat, 05 Dec 2026 22:58:53 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "published": "Sat, 05 Dec 2026 16:47:01 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,42 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+      "published": "Wed, 09 Dec 2026 06:56:28 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "published": "Wed, 09 Dec 2026 06:00:00 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+      "published": "Wed, 09 Dec 2026 05:50:25 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Microsoft fixes boot issues caused by recent Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+      "published": "Wed, 09 Dec 2026 04:44:22 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "published": "Wed, 09 Dec 2026 04:00:37 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+      "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+      "published": "Wed, 09 Dec 2026 03:25:38 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
       "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
       "published": "Tue, 08 Dec 2026 17:56:57 -0500",
@@ -572,40 +608,58 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-      "published": "Tue, 08 Dec 2026 11:41:24 -0500",
-      "source": "BleepingComputer"
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "published": "Wed, 09 Dec 2026 18:10:00 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-      "published": "Tue, 08 Dec 2026 10:01:11 -0500",
-      "source": "BleepingComputer"
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "published": "Wed, 09 Dec 2026 17:00:00 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-      "published": "Tue, 08 Dec 2026 06:35:20 -0500",
-      "source": "BleepingComputer"
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "published": "Wed, 09 Dec 2026 16:56:24 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Australia Post discloses data breach affecting 5 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-      "published": "Tue, 08 Dec 2026 04:57:06 -0500",
-      "source": "BleepingComputer"
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "published": "Wed, 09 Dec 2026 16:37:42 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Woolworths shuts down website, online shopping after new breach",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-      "published": "Tue, 08 Dec 2026 03:38:40 -0500",
-      "source": "BleepingComputer"
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "published": "Wed, 09 Dec 2026 12:34:21 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-      "published": "Tue, 08 Dec 2026 02:36:09 -0500",
-      "source": "BleepingComputer"
+      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+      "published": "Wed, 09 Dec 2026 12:12:54 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+      "published": "Wed, 09 Dec 2026 11:52:36 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+      "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+      "published": "Wed, 09 Dec 2026 11:52:09 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "published": "Wed, 09 Dec 2026 10:22:38 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
@@ -671,60 +725,6 @@
       "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
       "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
       "published": "Mon, 07 Dec 2026 21:42:42 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-      "published": "Mon, 07 Dec 2026 19:14:30 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "published": "Mon, 07 Dec 2026 18:26:26 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "published": "Mon, 07 Dec 2026 17:09:40 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "published": "Mon, 07 Dec 2026 13:58:10 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-      "published": "Mon, 07 Dec 2026 11:46:21 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "published": "Mon, 07 Dec 2026 11:12:14 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "published": "Sat, 05 Dec 2026 23:42:30 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "published": "Sat, 05 Dec 2026 22:58:53 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "published": "Sat, 05 Dec 2026 16:47:01 +0530",
       "source": "The Hacker News"
     },
     {
