@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-10T05:30:02.455034Z",
+  "generated_at": "2026-12-10T21:14:57.268351Z",
   "segment1": [
+    {
+      "title": "German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine",
+      "url": "https://databreaches.net/2026/12/10/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/",
+      "published": "Thu, 10 Dec 2026 14:05:40 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
+      "url": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/",
+      "published": "Thu, 10 Dec 2026 13:55:04 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "url": "https://databreaches.net/2026/12/10/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "published": "Thu, 10 Dec 2026 13:54:57 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "BC: Vernon clinic seeks answers after cyberattack halts Pacific Blue Cross payments",
+      "url": "https://databreaches.net/2026/12/10/bc-vernon-clinic-seeks-answers-after-cyberattack-halts-pacific-blue-cross-payments/",
+      "published": "Thu, 10 Dec 2026 13:54:42 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "Cyberattacks hit at least 17 states’ unemployment systems, 7 take portals offline, reports say",
       "url": "https://databreaches.net/2026/12/09/cyberattacks-hit-at-least-17-states-unemployment-systems-7-take-portals-offline-reports-say/",
@@ -35,35 +59,35 @@
       "title": "UK plans new powers to keep suspected hackers on a tight leash",
       "url": "https://databreaches.net/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/",
       "published": "Wed, 09 Dec 2026 14:52:00 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Dragos says Iran’s water utility malware was simple and likely AI-written",
-      "url": "https://databreaches.net/2026/12/09/dragos-says-irans-water-utility-malware-was-simple-and-likely-ai-written/",
-      "published": "Wed, 09 Dec 2026 14:51:53 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "FR: Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
-      "url": "https://databreaches.net/2026/12/08/fr-suspected-ransomware-attack-forces-paris-clinic-to-cancel-nearly-150-operations/",
-      "published": "Tue, 08 Dec 2026 14:41:46 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Iranian hacking group displays bomb threats on US jail inmates’ tablets",
-      "url": "https://databreaches.net/2026/12/08/iranian-hacking-group-displays-bomb-threats-on-us-jail-inmates-tablets/",
-      "published": "Tue, 08 Dec 2026 14:13:37 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "TeamViewer urges customers to patch max severity RCE chain",
-      "url": "https://databreaches.net/2026/12/08/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-      "published": "Tue, 08 Dec 2026 14:10:55 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine",
+      "url": "https://databreaches.net/2026/12/10/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/",
+      "published": "Thu, 10 Dec 2026 14:05:40 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
+      "url": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/",
+      "published": "Thu, 10 Dec 2026 13:55:04 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "url": "https://databreaches.net/2026/12/10/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "published": "Thu, 10 Dec 2026 13:54:57 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "BC: Vernon clinic seeks answers after cyberattack halts Pacific Blue Cross payments",
+      "url": "https://databreaches.net/2026/12/10/bc-vernon-clinic-seeks-answers-after-cyberattack-halts-pacific-blue-cross-payments/",
+      "published": "Thu, 10 Dec 2026 13:54:42 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "Cyberattacks hit at least 17 states’ unemployment systems, 7 take portals offline, reports say",
       "url": "https://databreaches.net/2026/12/09/cyberattacks-hit-at-least-17-states-unemployment-systems-7-take-portals-offline-reports-say/",
       "published": "Thu, 10 Dec 2026 01:58:14 +0000",
@@ -97,30 +121,6 @@
       "title": "UK plans new powers to keep suspected hackers on a tight leash",
       "url": "https://databreaches.net/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/",
       "published": "Wed, 09 Dec 2026 14:52:00 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Dragos says Iran’s water utility malware was simple and likely AI-written",
-      "url": "https://databreaches.net/2026/12/09/dragos-says-irans-water-utility-malware-was-simple-and-likely-ai-written/",
-      "published": "Wed, 09 Dec 2026 14:51:53 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "FR: Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
-      "url": "https://databreaches.net/2026/12/08/fr-suspected-ransomware-attack-forces-paris-clinic-to-cancel-nearly-150-operations/",
-      "published": "Tue, 08 Dec 2026 14:41:46 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Iranian hacking group displays bomb threats on US jail inmates’ tablets",
-      "url": "https://databreaches.net/2026/12/08/iranian-hacking-group-displays-bomb-threats-on-us-jail-inmates-tablets/",
-      "published": "Tue, 08 Dec 2026 14:13:37 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "TeamViewer urges customers to patch max severity RCE chain",
-      "url": "https://databreaches.net/2026/12/08/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-      "published": "Tue, 08 Dec 2026 14:10:55 +0000",
       "source": "DataBreaches.Net"
     }
   ],
@@ -186,6 +186,72 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "published": "Thu, 10 Dec 2026 15:18:19 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+      "published": "Thu, 10 Dec 2026 14:39:59 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+      "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+      "published": "Thu, 10 Dec 2026 12:28:06 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+      "published": "Thu, 10 Dec 2026 12:14:11 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Nestlé confirms cyberattack impacting customer, partner data",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+      "published": "Thu, 10 Dec 2026 09:04:41 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+      "published": "Thu, 10 Dec 2026 07:15:11 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Microsoft fixes printing issues triggered by security updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+      "published": "Thu, 10 Dec 2026 05:52:26 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+      "published": "Thu, 10 Dec 2026 04:44:22 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+      "published": "Thu, 10 Dec 2026 03:40:20 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+      "published": "Thu, 10 Dec 2026 03:01:11 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "published": "Thu, 10 Dec 2026 02:35:31 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "HashiCorp confirms Terraform cloud breach, suspends services",
       "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
       "published": "Wed, 09 Dec 2026 18:05:10 -0500",
@@ -210,70 +276,76 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-      "published": "Wed, 09 Dec 2026 10:01:11 -0500",
-      "source": "BleepingComputer"
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "published": "Fri, 11 Dec 2026 00:14:25 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-      "published": "Wed, 09 Dec 2026 06:56:28 -0500",
-      "source": "BleepingComputer"
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "published": "Thu, 10 Dec 2026 23:48:28 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-      "published": "Wed, 09 Dec 2026 06:00:00 -0500",
-      "source": "BleepingComputer"
+      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+      "published": "Thu, 10 Dec 2026 23:37:02 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-      "published": "Wed, 09 Dec 2026 05:50:25 -0500",
-      "source": "BleepingComputer"
+      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+      "published": "Thu, 10 Dec 2026 23:13:18 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Microsoft fixes boot issues caused by recent Windows updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-      "published": "Wed, 09 Dec 2026 04:44:22 -0500",
-      "source": "BleepingComputer"
+      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+      "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+      "published": "Thu, 10 Dec 2026 21:53:21 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-      "published": "Wed, 09 Dec 2026 04:00:37 -0500",
-      "source": "BleepingComputer"
+      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+      "published": "Thu, 10 Dec 2026 19:30:57 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-      "published": "Wed, 09 Dec 2026 03:25:38 -0500",
-      "source": "BleepingComputer"
+      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+      "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+      "published": "Thu, 10 Dec 2026 16:49:29 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-      "published": "Tue, 08 Dec 2026 17:56:57 -0500",
-      "source": "BleepingComputer"
+      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+      "published": "Thu, 10 Dec 2026 16:15:54 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "published": "Tue, 08 Dec 2026 17:26:09 -0500",
-      "source": "BleepingComputer"
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "published": "Thu, 10 Dec 2026 12:57:01 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-      "published": "Tue, 08 Dec 2026 16:55:55 -0500",
-      "source": "BleepingComputer"
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "published": "Thu, 10 Dec 2026 12:11:22 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-      "published": "Tue, 08 Dec 2026 15:55:48 -0500",
-      "source": "BleepingComputer"
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "published": "Thu, 10 Dec 2026 11:55:53 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "published": "Thu, 10 Dec 2026 11:50:08 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
@@ -321,78 +393,6 @@
       "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
       "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
       "published": "Wed, 09 Dec 2026 12:34:21 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-      "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-      "published": "Wed, 09 Dec 2026 12:12:54 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-      "published": "Wed, 09 Dec 2026 11:52:36 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-      "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-      "published": "Wed, 09 Dec 2026 11:52:09 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-      "published": "Wed, 09 Dec 2026 10:22:38 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-      "published": "Tue, 08 Dec 2026 22:11:03 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-      "published": "Tue, 08 Dec 2026 19:01:48 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-      "published": "Tue, 08 Dec 2026 18:20:20 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-      "published": "Tue, 08 Dec 2026 17:09:46 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-      "published": "Tue, 08 Dec 2026 16:50:18 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-      "published": "Tue, 08 Dec 2026 16:19:13 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-      "published": "Tue, 08 Dec 2026 14:18:17 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-      "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-      "published": "Tue, 08 Dec 2026 13:14:42 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,72 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "published": "Thu, 10 Dec 2026 15:18:19 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+      "published": "Thu, 10 Dec 2026 14:39:59 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+      "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+      "published": "Thu, 10 Dec 2026 12:28:06 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+      "published": "Thu, 10 Dec 2026 12:14:11 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Nestlé confirms cyberattack impacting customer, partner data",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+      "published": "Thu, 10 Dec 2026 09:04:41 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+      "published": "Thu, 10 Dec 2026 07:15:11 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Microsoft fixes printing issues triggered by security updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+      "published": "Thu, 10 Dec 2026 05:52:26 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+      "published": "Thu, 10 Dec 2026 04:44:22 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+      "published": "Thu, 10 Dec 2026 03:40:20 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+      "published": "Thu, 10 Dec 2026 03:01:11 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "published": "Thu, 10 Dec 2026 02:35:31 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "HashiCorp confirms Terraform cloud breach, suspends services",
       "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
       "published": "Wed, 09 Dec 2026 18:05:10 -0500",
@@ -542,70 +608,76 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-      "published": "Wed, 09 Dec 2026 10:01:11 -0500",
-      "source": "BleepingComputer"
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "published": "Fri, 11 Dec 2026 00:14:25 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-      "published": "Wed, 09 Dec 2026 06:56:28 -0500",
-      "source": "BleepingComputer"
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "published": "Thu, 10 Dec 2026 23:48:28 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-      "published": "Wed, 09 Dec 2026 06:00:00 -0500",
-      "source": "BleepingComputer"
+      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+      "published": "Thu, 10 Dec 2026 23:37:02 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-      "published": "Wed, 09 Dec 2026 05:50:25 -0500",
-      "source": "BleepingComputer"
+      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+      "published": "Thu, 10 Dec 2026 23:13:18 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Microsoft fixes boot issues caused by recent Windows updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-      "published": "Wed, 09 Dec 2026 04:44:22 -0500",
-      "source": "BleepingComputer"
+      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+      "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+      "published": "Thu, 10 Dec 2026 21:53:21 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-      "published": "Wed, 09 Dec 2026 04:00:37 -0500",
-      "source": "BleepingComputer"
+      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+      "published": "Thu, 10 Dec 2026 19:30:57 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-      "published": "Wed, 09 Dec 2026 03:25:38 -0500",
-      "source": "BleepingComputer"
+      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+      "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+      "published": "Thu, 10 Dec 2026 16:49:29 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-      "published": "Tue, 08 Dec 2026 17:56:57 -0500",
-      "source": "BleepingComputer"
+      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+      "published": "Thu, 10 Dec 2026 16:15:54 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "published": "Tue, 08 Dec 2026 17:26:09 -0500",
-      "source": "BleepingComputer"
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "published": "Thu, 10 Dec 2026 12:57:01 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-      "published": "Tue, 08 Dec 2026 16:55:55 -0500",
-      "source": "BleepingComputer"
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "published": "Thu, 10 Dec 2026 12:11:22 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-      "published": "Tue, 08 Dec 2026 15:55:48 -0500",
-      "source": "BleepingComputer"
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "published": "Thu, 10 Dec 2026 11:55:53 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "published": "Thu, 10 Dec 2026 11:50:08 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
@@ -653,78 +725,6 @@
       "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
       "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
       "published": "Wed, 09 Dec 2026 12:34:21 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-      "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-      "published": "Wed, 09 Dec 2026 12:12:54 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-      "published": "Wed, 09 Dec 2026 11:52:36 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-      "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-      "published": "Wed, 09 Dec 2026 11:52:09 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-      "published": "Wed, 09 Dec 2026 10:22:38 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-      "published": "Tue, 08 Dec 2026 22:11:03 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-      "published": "Tue, 08 Dec 2026 19:01:48 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-      "published": "Tue, 08 Dec 2026 18:20:20 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-      "published": "Tue, 08 Dec 2026 17:09:46 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-      "published": "Tue, 08 Dec 2026 16:50:18 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-      "published": "Tue, 08 Dec 2026 16:19:13 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-      "published": "Tue, 08 Dec 2026 14:18:17 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-      "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-      "published": "Tue, 08 Dec 2026 13:14:42 +0530",
       "source": "The Hacker News"
     },
     {
