@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-12T04:25:04.625525Z",
+  "generated_at": "2026-12-12T19:57:05.631381Z",
   "segment1": [
+    {
+      "title": "Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain",
+      "url": "https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/",
+      "published": "Sat, 12 Dec 2026 15:49:06 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Principal Financial Group’s Attack-Related Outage Has Blocked Customer Access for Nine Days",
+      "url": "https://databreaches.net/2026/12/12/principal-financial-groups-attack-related-outage-has-blocked-customer-access-for-nine-days/",
+      "published": "Sat, 12 Dec 2026 15:07:27 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "“Kazu” arrested in Morocco over ManageMyHealth cyberattack",
       "url": "https://databreaches.net/2026/12/11/kazu-arrested-in-morocco-over-managemyhealth-cyberattack/",
@@ -47,23 +59,23 @@
       "title": "German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine",
       "url": "https://databreaches.net/2026/12/10/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/",
       "published": "Thu, 10 Dec 2026 14:05:40 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
-      "url": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/",
-      "published": "Thu, 10 Dec 2026 13:55:04 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-      "url": "https://databreaches.net/2026/12/10/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-      "published": "Thu, 10 Dec 2026 13:54:57 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain",
+      "url": "https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/",
+      "published": "Sat, 12 Dec 2026 15:49:06 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Principal Financial Group’s Attack-Related Outage Has Blocked Customer Access for Nine Days",
+      "url": "https://databreaches.net/2026/12/12/principal-financial-groups-attack-related-outage-has-blocked-customer-access-for-nine-days/",
+      "published": "Sat, 12 Dec 2026 15:07:27 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "“Kazu” arrested in Morocco over ManageMyHealth cyberattack",
       "url": "https://databreaches.net/2026/12/11/kazu-arrested-in-morocco-over-managemyhealth-cyberattack/",
       "published": "Sat, 12 Dec 2026 03:44:54 +0000",
@@ -109,18 +121,6 @@
       "title": "German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine",
       "url": "https://databreaches.net/2026/12/10/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/",
       "published": "Thu, 10 Dec 2026 14:05:40 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
-      "url": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/",
-      "published": "Thu, 10 Dec 2026 13:55:04 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-      "url": "https://databreaches.net/2026/12/10/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-      "published": "Thu, 10 Dec 2026 13:54:57 +0000",
       "source": "DataBreaches.Net"
     }
   ],
@@ -184,6 +184,24 @@
       "url": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
       "published": "Wed, 21 Oct 2026 15:26:07 +0000",
       "source": "Krebs on Security"
+    },
+    {
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "published": "Sat, 12 Dec 2026 12:50:56 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "published": "Sat, 12 Dec 2026 10:16:54 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "published": "Sat, 12 Dec 2026 09:10:19 -0500",
+      "source": "BleepingComputer"
     },
     {
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
@@ -258,22 +276,28 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-      "published": "Thu, 10 Dec 2026 17:37:40 -0500",
-      "source": "BleepingComputer"
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "published": "Sat, 12 Dec 2026 17:18:35 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-      "published": "Thu, 10 Dec 2026 16:38:10 -0500",
-      "source": "BleepingComputer"
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "published": "Sat, 12 Dec 2026 16:23:27 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "published": "Thu, 10 Dec 2026 15:18:19 -0500",
-      "source": "BleepingComputer"
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "published": "Sat, 12 Dec 2026 15:40:06 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "published": "Sat, 12 Dec 2026 15:14:28 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
@@ -369,30 +393,6 @@
       "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
       "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
       "published": "Thu, 10 Dec 2026 19:30:57 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
-      "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
-      "published": "Thu, 10 Dec 2026 16:49:29 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-      "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-      "published": "Thu, 10 Dec 2026 16:15:54 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-      "published": "Thu, 10 Dec 2026 12:57:01 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-      "published": "Thu, 10 Dec 2026 12:11:22 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,24 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "published": "Sat, 12 Dec 2026 12:50:56 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "published": "Sat, 12 Dec 2026 10:16:54 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "published": "Sat, 12 Dec 2026 09:10:19 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
       "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
       "published": "Fri, 11 Dec 2026 15:16:48 -0500",
@@ -590,22 +608,28 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-      "published": "Thu, 10 Dec 2026 17:37:40 -0500",
-      "source": "BleepingComputer"
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "published": "Sat, 12 Dec 2026 17:18:35 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-      "published": "Thu, 10 Dec 2026 16:38:10 -0500",
-      "source": "BleepingComputer"
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "published": "Sat, 12 Dec 2026 16:23:27 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "published": "Thu, 10 Dec 2026 15:18:19 -0500",
-      "source": "BleepingComputer"
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "published": "Sat, 12 Dec 2026 15:40:06 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "published": "Sat, 12 Dec 2026 15:14:28 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
@@ -701,30 +725,6 @@
       "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
       "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
       "published": "Thu, 10 Dec 2026 19:30:57 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
-      "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
-      "published": "Thu, 10 Dec 2026 16:49:29 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-      "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-      "published": "Thu, 10 Dec 2026 16:15:54 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-      "published": "Thu, 10 Dec 2026 12:57:01 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-      "published": "Thu, 10 Dec 2026 12:11:22 +0530",
       "source": "The Hacker News"
     },
     {
