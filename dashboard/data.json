@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-12T19:57:05.631381Z",
+  "generated_at": "2026-12-13T08:25:26.240145Z",
   "segment1": [
+    {
+      "title": "EVE Online data breach exposes players’ real-world identities",
+      "url": "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/",
+      "published": "Sun, 13 Dec 2026 02:27:54 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain",
       "url": "https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/",
@@ -53,17 +59,17 @@
       "title": "SinCity Hosting experienced a data breach. Did its customers ever read the fine print?  (1)",
       "url": "https://databreaches.net/2026/12/11/sincity-hosting-experienced-a-data-breach-did-its-customers-ever-read-the-fine-print/",
       "published": "Fri, 11 Dec 2026 12:10:12 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine",
-      "url": "https://databreaches.net/2026/12/10/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/",
-      "published": "Thu, 10 Dec 2026 14:05:40 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "EVE Online data breach exposes players’ real-world identities",
+      "url": "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/",
+      "published": "Sun, 13 Dec 2026 02:27:54 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain",
       "url": "https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/",
       "published": "Sat, 12 Dec 2026 15:49:06 +0000",
@@ -115,12 +121,6 @@
       "title": "SinCity Hosting experienced a data breach. Did its customers ever read the fine print?  (1)",
       "url": "https://databreaches.net/2026/12/11/sincity-hosting-experienced-a-data-breach-did-its-customers-ever-read-the-fine-print/",
       "published": "Fri, 11 Dec 2026 12:10:12 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine",
-      "url": "https://databreaches.net/2026/12/10/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/",
-      "published": "Thu, 10 Dec 2026 14:05:40 +0000",
       "source": "DataBreaches.Net"
     }
   ],
@@ -276,6 +276,12 @@
       "source": "BleepingComputer"
     },
     {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "published": "Sun, 13 Dec 2026 11:44:43 +0530",
+      "source": "The Hacker News"
+    },
+    {
       "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
       "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
       "published": "Sat, 12 Dec 2026 17:18:35 +0530",
@@ -387,12 +393,6 @@
       "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
       "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
       "published": "Thu, 10 Dec 2026 21:53:21 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-      "published": "Thu, 10 Dec 2026 19:30:57 +0530",
       "source": "The Hacker News"
     },
     {
@@ -608,6 +608,12 @@
       "source": "BleepingComputer"
     },
     {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "published": "Sun, 13 Dec 2026 11:44:43 +0530",
+      "source": "The Hacker News"
+    },
+    {
       "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
       "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
       "published": "Sat, 12 Dec 2026 17:18:35 +0530",
@@ -719,12 +725,6 @@
       "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
       "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
       "published": "Thu, 10 Dec 2026 21:53:21 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-      "published": "Thu, 10 Dec 2026 19:30:57 +0530",
       "source": "The Hacker News"
     },
     {
