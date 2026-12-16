@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-16T16:13:47.232790Z",
+  "generated_at": "2026-12-16T23:10:22.834644Z",
   "segment1": [
+    {
+      "title": "Exclusive: Two small school districts hacked and leaked; access allegedly linked to credentials found on infostealer logs",
+      "url": "https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/",
+      "published": "Wed, 16 Dec 2026 22:54:34 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "EU and UK issue fresh cyber sanctions",
       "url": "https://databreaches.net/2026/12/16/eu-and-uk-issue-fresh-cyber-sanctions/",
@@ -53,17 +59,17 @@
       "title": "Praxis EMR Listed by Three Threat Groups",
       "url": "https://databreaches.net/2026/12/15/praxis-emr-listed-by-three-threat-groups/",
       "published": "Tue, 15 Dec 2026 17:56:53 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "IT impersonators hack Austin Health and other key Victorian health services",
-      "url": "https://databreaches.net/2026/12/15/it-impersonators-hack-austin-health-and-other-key-victorian-health-services/",
-      "published": "Tue, 15 Dec 2026 13:49:44 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "Exclusive: Two small school districts hacked and leaked; access allegedly linked to credentials found on infostealer logs",
+      "url": "https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/",
+      "published": "Wed, 16 Dec 2026 22:54:34 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "EU and UK issue fresh cyber sanctions",
       "url": "https://databreaches.net/2026/12/16/eu-and-uk-issue-fresh-cyber-sanctions/",
       "published": "Wed, 16 Dec 2026 15:09:04 +0000",
@@ -115,12 +121,6 @@
       "title": "Praxis EMR Listed by Three Threat Groups",
       "url": "https://databreaches.net/2026/12/15/praxis-emr-listed-by-three-threat-groups/",
       "published": "Tue, 15 Dec 2026 17:56:53 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "IT impersonators hack Austin Health and other key Victorian health services",
-      "url": "https://databreaches.net/2026/12/15/it-impersonators-hack-austin-health-and-other-key-victorian-health-services/",
-      "published": "Tue, 15 Dec 2026 13:49:44 +0000",
       "source": "DataBreaches.Net"
     }
   ],
@@ -186,6 +186,48 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "published": "Wed, 16 Dec 2026 17:32:21 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "published": "Wed, 16 Dec 2026 16:37:40 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Resy dining reservation service taken offline after security incident",
+      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "published": "Wed, 16 Dec 2026 15:46:03 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "published": "Wed, 16 Dec 2026 15:42:34 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "published": "Wed, 16 Dec 2026 14:04:36 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "published": "Wed, 16 Dec 2026 13:15:05 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "published": "Wed, 16 Dec 2026 11:46:07 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
       "published": "Wed, 16 Dec 2026 10:28:51 -0500",
@@ -234,46 +276,34 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-      "published": "Tue, 15 Dec 2026 15:00:03 -0500",
-      "source": "BleepingComputer"
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "published": "Thu, 17 Dec 2026 00:56:51 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-      "published": "Tue, 15 Dec 2026 11:18:25 -0500",
-      "source": "BleepingComputer"
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "published": "Thu, 17 Dec 2026 00:19:03 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Trend Micro discloses data breach after NemesIIS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-      "published": "Tue, 15 Dec 2026 11:00:30 -0500",
-      "source": "BleepingComputer"
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "published": "Wed, 16 Dec 2026 22:30:55 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Cloud security: Credentials can be rotated, but trust can't",
-      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-      "published": "Tue, 15 Dec 2026 10:01:11 -0500",
-      "source": "BleepingComputer"
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "published": "Wed, 16 Dec 2026 22:26:17 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Woolworths reports $180 million sales loss after cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-      "published": "Tue, 15 Dec 2026 06:14:19 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-      "published": "Tue, 15 Dec 2026 04:54:27 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "published": "Tue, 15 Dec 2026 03:55:30 -0500",
-      "source": "BleepingComputer"
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "published": "Wed, 16 Dec 2026 20:46:11 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
@@ -363,36 +393,6 @@
       "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
       "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
       "published": "Tue, 15 Dec 2026 14:16:42 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "published": "Mon, 14 Dec 2026 22:31:55 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "published": "Mon, 14 Dec 2026 22:22:05 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "published": "Mon, 14 Dec 2026 21:07:39 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-      "published": "Mon, 14 Dec 2026 18:46:33 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-      "published": "Mon, 14 Dec 2026 18:46:08 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,48 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "published": "Wed, 16 Dec 2026 17:32:21 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "published": "Wed, 16 Dec 2026 16:37:40 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Resy dining reservation service taken offline after security incident",
+      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "published": "Wed, 16 Dec 2026 15:46:03 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "published": "Wed, 16 Dec 2026 15:42:34 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "published": "Wed, 16 Dec 2026 14:04:36 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "published": "Wed, 16 Dec 2026 13:15:05 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "published": "Wed, 16 Dec 2026 11:46:07 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
       "published": "Wed, 16 Dec 2026 10:28:51 -0500",
@@ -566,46 +608,34 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-      "published": "Tue, 15 Dec 2026 15:00:03 -0500",
-      "source": "BleepingComputer"
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "published": "Thu, 17 Dec 2026 00:56:51 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-      "published": "Tue, 15 Dec 2026 11:18:25 -0500",
-      "source": "BleepingComputer"
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "published": "Thu, 17 Dec 2026 00:19:03 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Trend Micro discloses data breach after NemesIIS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-      "published": "Tue, 15 Dec 2026 11:00:30 -0500",
-      "source": "BleepingComputer"
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "published": "Wed, 16 Dec 2026 22:30:55 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Cloud security: Credentials can be rotated, but trust can't",
-      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-      "published": "Tue, 15 Dec 2026 10:01:11 -0500",
-      "source": "BleepingComputer"
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "published": "Wed, 16 Dec 2026 22:26:17 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Woolworths reports $180 million sales loss after cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-      "published": "Tue, 15 Dec 2026 06:14:19 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-      "published": "Tue, 15 Dec 2026 04:54:27 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "published": "Tue, 15 Dec 2026 03:55:30 -0500",
-      "source": "BleepingComputer"
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "published": "Wed, 16 Dec 2026 20:46:11 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
@@ -695,36 +725,6 @@
       "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
       "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
       "published": "Tue, 15 Dec 2026 14:16:42 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "published": "Mon, 14 Dec 2026 22:31:55 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "published": "Mon, 14 Dec 2026 22:22:05 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "published": "Mon, 14 Dec 2026 21:07:39 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-      "published": "Mon, 14 Dec 2026 18:46:33 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-      "published": "Mon, 14 Dec 2026 18:46:08 +0530",
       "source": "The Hacker News"
     },
     {
