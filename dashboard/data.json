@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:25:07.941274Z",
+  "generated_at": "2026-12-17T10:19:18.827307Z",
   "segment1": [
     {
       "title": "Exclusive: Two small school districts hacked and leaked; access allegedly linked to credentials found on infostealer logs",
@@ -186,6 +186,12 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "published": "Thu, 17 Dec 2026 05:00:00 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
       "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
       "published": "Wed, 16 Dec 2026 20:34:34 -0500",
@@ -270,10 +276,40 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-      "published": "Wed, 16 Dec 2026 02:19:18 -0500",
-      "source": "BleepingComputer"
+      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+      "published": "Thu, 17 Dec 2026 14:17:35 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+      "published": "Thu, 17 Dec 2026 14:06:28 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+      "published": "Thu, 17 Dec 2026 14:00:11 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+      "published": "Thu, 17 Dec 2026 13:31:26 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "published": "Thu, 17 Dec 2026 12:44:15 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "published": "Thu, 17 Dec 2026 10:46:22 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
@@ -357,42 +393,6 @@
       "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
       "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
       "published": "Tue, 15 Dec 2026 21:40:25 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-      "published": "Tue, 15 Dec 2026 19:57:17 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "published": "Tue, 15 Dec 2026 18:10:00 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "published": "Tue, 15 Dec 2026 18:05:00 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-      "published": "Tue, 15 Dec 2026 16:30:00 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-      "published": "Tue, 15 Dec 2026 14:57:30 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-      "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-      "published": "Tue, 15 Dec 2026 14:16:42 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,12 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "published": "Thu, 17 Dec 2026 05:00:00 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
       "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
       "published": "Wed, 16 Dec 2026 20:34:34 -0500",
@@ -602,10 +608,40 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-      "published": "Wed, 16 Dec 2026 02:19:18 -0500",
-      "source": "BleepingComputer"
+      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+      "published": "Thu, 17 Dec 2026 14:17:35 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+      "published": "Thu, 17 Dec 2026 14:06:28 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+      "published": "Thu, 17 Dec 2026 14:00:11 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+      "published": "Thu, 17 Dec 2026 13:31:26 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "published": "Thu, 17 Dec 2026 12:44:15 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "published": "Thu, 17 Dec 2026 10:46:22 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
@@ -689,42 +725,6 @@
       "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
       "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
       "published": "Tue, 15 Dec 2026 21:40:25 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-      "published": "Tue, 15 Dec 2026 19:57:17 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "published": "Tue, 15 Dec 2026 18:10:00 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "published": "Tue, 15 Dec 2026 18:05:00 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-      "published": "Tue, 15 Dec 2026 16:30:00 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-      "published": "Tue, 15 Dec 2026 14:57:30 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-      "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-      "published": "Tue, 15 Dec 2026 14:16:42 +0530",
       "source": "The Hacker News"
     },
     {
