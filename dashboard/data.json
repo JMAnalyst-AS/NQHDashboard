@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-17T16:48:00.241616Z",
+  "generated_at": "2026-12-17T20:57:58.506135Z",
   "segment1": [
+    {
+      "title": "‘Strict liability’: The legal standard several states are using to try to rein in AI",
+      "url": "https://databreaches.net/2026/12/17/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai/",
+      "published": "Thu, 17 Dec 2026 17:22:44 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "KR: Wonju disability center hit by ransomware",
       "url": "https://databreaches.net/2026/12/17/kr-wonju-disability-center-hit-by-ransomware/",
@@ -53,17 +59,17 @@
       "title": "Almost 150,000 hit in latest data leak through VodafoneZiggo’s vendor",
       "url": "https://databreaches.net/2026/12/16/almost-150000-hit-in-latest-data-leak-through-vodafoneziggos-vendor/",
       "published": "Wed, 16 Dec 2026 15:02:01 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "JPN: Outgoing Park24 Chief Apologizes for Times Car Data Breach",
-      "url": "https://databreaches.net/2026/12/16/jpn-outgoing-park24-chief-apologizes-for-times-car-data-breach/",
-      "published": "Wed, 16 Dec 2026 15:01:43 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "‘Strict liability’: The legal standard several states are using to try to rein in AI",
+      "url": "https://databreaches.net/2026/12/17/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai/",
+      "published": "Thu, 17 Dec 2026 17:22:44 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "KR: Wonju disability center hit by ransomware",
       "url": "https://databreaches.net/2026/12/17/kr-wonju-disability-center-hit-by-ransomware/",
       "published": "Thu, 17 Dec 2026 13:51:32 +0000",
@@ -115,12 +121,6 @@
       "title": "Almost 150,000 hit in latest data leak through VodafoneZiggo’s vendor",
       "url": "https://databreaches.net/2026/12/16/almost-150000-hit-in-latest-data-leak-through-vodafoneziggos-vendor/",
       "published": "Wed, 16 Dec 2026 15:02:01 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "JPN: Outgoing Park24 Chief Apologizes for Times Car Data Breach",
-      "url": "https://databreaches.net/2026/12/16/jpn-outgoing-park24-chief-apologizes-for-times-car-data-breach/",
-      "published": "Wed, 16 Dec 2026 15:01:43 +0000",
       "source": "DataBreaches.Net"
     }
   ],
@@ -184,6 +184,24 @@
       "url": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
       "published": "Tue, 03 Nov 2026 02:24:31 +0000",
       "source": "Krebs on Security"
+    },
+    {
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "published": "Thu, 17 Dec 2026 15:19:23 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Redis suffers security breach exposing customer database backups",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "published": "Thu, 17 Dec 2026 14:24:00 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "published": "Thu, 17 Dec 2026 12:32:37 -0500",
+      "source": "BleepingComputer"
     },
     {
       "title": "PHP fixes two critical RCE flaws in Apache mod_php",
@@ -258,22 +276,16 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "published": "Wed, 16 Dec 2026 15:42:34 -0500",
-      "source": "BleepingComputer"
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "published": "Fri, 18 Dec 2026 01:18:21 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "published": "Wed, 16 Dec 2026 14:04:36 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "published": "Wed, 16 Dec 2026 13:15:05 -0500",
-      "source": "BleepingComputer"
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "published": "Fri, 18 Dec 2026 00:25:47 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
@@ -381,18 +393,6 @@
       "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
       "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
       "published": "Wed, 16 Dec 2026 20:46:11 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "published": "Wed, 16 Dec 2026 18:24:08 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Rebuild the planet",
-      "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
-      "published": "Wed, 16 Dec 2026 17:16:04 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,24 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "published": "Thu, 17 Dec 2026 15:19:23 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Redis suffers security breach exposing customer database backups",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "published": "Thu, 17 Dec 2026 14:24:00 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "published": "Thu, 17 Dec 2026 12:32:37 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "PHP fixes two critical RCE flaws in Apache mod_php",
       "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
       "published": "Thu, 17 Dec 2026 11:38:25 -0500",
@@ -590,22 +608,16 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "published": "Wed, 16 Dec 2026 15:42:34 -0500",
-      "source": "BleepingComputer"
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "published": "Fri, 18 Dec 2026 01:18:21 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "published": "Wed, 16 Dec 2026 14:04:36 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "published": "Wed, 16 Dec 2026 13:15:05 -0500",
-      "source": "BleepingComputer"
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "published": "Fri, 18 Dec 2026 00:25:47 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
@@ -713,18 +725,6 @@
       "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
       "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
       "published": "Wed, 16 Dec 2026 20:46:11 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "published": "Wed, 16 Dec 2026 18:24:08 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Rebuild the planet",
-      "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
-      "published": "Wed, 16 Dec 2026 17:16:04 +0530",
       "source": "The Hacker News"
     },
     {
