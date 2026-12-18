@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:47:58.211703Z",
+  "generated_at": "2026-12-18T21:38:45.409414Z",
   "segment1": [
     {
       "title": "US State Department takes some systems offline following ‘potential security incident,’ internal memo shows",
@@ -186,6 +186,24 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "published": "Fri, 18 Dec 2026 16:11:31 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "published": "Fri, 18 Dec 2026 15:12:09 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "published": "Fri, 18 Dec 2026 14:54:51 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Chatbots Are Your Frontline and Your Biggest Risk",
       "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
       "published": "Fri, 18 Dec 2026 10:00:10 -0500",
@@ -258,22 +276,16 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "TikTok fined $2 bilion in Europe over addictive design",
-      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-      "published": "Thu, 17 Dec 2026 08:24:48 -0500",
-      "source": "BleepingComputer"
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "published": "Fri, 18 Dec 2026 23:15:31 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-      "published": "Thu, 17 Dec 2026 07:21:42 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-      "published": "Thu, 17 Dec 2026 06:19:46 -0500",
-      "source": "BleepingComputer"
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "published": "Fri, 18 Dec 2026 23:14:35 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
@@ -381,18 +393,6 @@
       "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
       "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
       "published": "Thu, 17 Dec 2026 18:10:00 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-      "published": "Thu, 17 Dec 2026 17:00:39 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "published": "Thu, 17 Dec 2026 14:17:35 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,24 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "published": "Fri, 18 Dec 2026 16:11:31 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "published": "Fri, 18 Dec 2026 15:12:09 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "published": "Fri, 18 Dec 2026 14:54:51 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Chatbots Are Your Frontline and Your Biggest Risk",
       "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
       "published": "Fri, 18 Dec 2026 10:00:10 -0500",
@@ -590,22 +608,16 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "TikTok fined $2 bilion in Europe over addictive design",
-      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-      "published": "Thu, 17 Dec 2026 08:24:48 -0500",
-      "source": "BleepingComputer"
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "published": "Fri, 18 Dec 2026 23:15:31 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-      "published": "Thu, 17 Dec 2026 07:21:42 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-      "published": "Thu, 17 Dec 2026 06:19:46 -0500",
-      "source": "BleepingComputer"
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "published": "Fri, 18 Dec 2026 23:14:35 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
@@ -713,18 +725,6 @@
       "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
       "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
       "published": "Thu, 17 Dec 2026 18:10:00 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-      "published": "Thu, 17 Dec 2026 17:00:39 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "published": "Thu, 17 Dec 2026 14:17:35 +0530",
       "source": "The Hacker News"
     },
     {
