@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-18T00:22:01.028498Z",
+  "generated_at": "2026-12-18T05:45:37.014031Z",
   "segment1": [
+    {
+      "title": "HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC",
+      "url": "https://databreaches.net/2026/12/17/hhs-office-for-civil-rights-settles-ransomware-investigation-of-central-kentucky-radiology-pllc/",
+      "published": "Fri, 18 Dec 2026 00:45:57 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "Switzerland Indicted Two Russian Nationals in 8Base Ransomware Investigation; They Admitted to Crimes",
       "url": "https://databreaches.net/2026/12/17/switzerland-indicted-two-russian-nationals-in-8base-ransomware-investigation-they-admitted-to-crimes/",
@@ -53,17 +59,17 @@
       "title": "Hacker’s server reveals 742,000 Frontier Airlines booking records and payment-card data",
       "url": "https://databreaches.net/2026/12/16/hackers-server-reveals-742000-frontier-airlines-booking-records-and-payment-card-data/",
       "published": "Wed, 16 Dec 2026 15:02:29 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "UK: Scottish health board warned twice before hackers stole two decades of patient data",
-      "url": "https://databreaches.net/2026/12/16/uk-scottish-health-board-warned-twice-before-hackers-stole-two-decades-of-patient-data/",
-      "published": "Wed, 16 Dec 2026 15:02:19 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC",
+      "url": "https://databreaches.net/2026/12/17/hhs-office-for-civil-rights-settles-ransomware-investigation-of-central-kentucky-radiology-pllc/",
+      "published": "Fri, 18 Dec 2026 00:45:57 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "Switzerland Indicted Two Russian Nationals in 8Base Ransomware Investigation; They Admitted to Crimes",
       "url": "https://databreaches.net/2026/12/17/switzerland-indicted-two-russian-nationals-in-8base-ransomware-investigation-they-admitted-to-crimes/",
       "published": "Thu, 17 Dec 2026 23:02:46 +0000",
@@ -115,12 +121,6 @@
       "title": "Hacker’s server reveals 742,000 Frontier Airlines booking records and payment-card data",
       "url": "https://databreaches.net/2026/12/16/hackers-server-reveals-742000-frontier-airlines-booking-records-and-payment-card-data/",
       "published": "Wed, 16 Dec 2026 15:02:29 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "UK: Scottish health board warned twice before hackers stole two decades of patient data",
-      "url": "https://databreaches.net/2026/12/16/uk-scottish-health-board-warned-twice-before-hackers-stole-two-decades-of-patient-data/",
-      "published": "Wed, 16 Dec 2026 15:02:19 +0000",
       "source": "DataBreaches.Net"
     }
   ],
@@ -276,6 +276,24 @@
       "source": "BleepingComputer"
     },
     {
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "published": "Fri, 18 Dec 2026 10:51:43 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "published": "Fri, 18 Dec 2026 10:51:26 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "published": "Fri, 18 Dec 2026 10:48:19 +0530",
+      "source": "The Hacker News"
+    },
+    {
       "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
       "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
       "published": "Fri, 18 Dec 2026 01:18:21 +0530",
@@ -375,24 +393,6 @@
       "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
       "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
       "published": "Thu, 17 Dec 2026 00:19:03 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "published": "Wed, 16 Dec 2026 22:30:55 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "published": "Wed, 16 Dec 2026 22:26:17 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "published": "Wed, 16 Dec 2026 20:46:11 +0530",
       "source": "The Hacker News"
     },
     {
@@ -608,6 +608,24 @@
       "source": "BleepingComputer"
     },
     {
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "published": "Fri, 18 Dec 2026 10:51:43 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "published": "Fri, 18 Dec 2026 10:51:26 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "published": "Fri, 18 Dec 2026 10:48:19 +0530",
+      "source": "The Hacker News"
+    },
+    {
       "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
       "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
       "published": "Fri, 18 Dec 2026 01:18:21 +0530",
@@ -707,24 +725,6 @@
       "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
       "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
       "published": "Thu, 17 Dec 2026 00:19:03 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "published": "Wed, 16 Dec 2026 22:30:55 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "published": "Wed, 16 Dec 2026 22:26:17 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "published": "Wed, 16 Dec 2026 20:46:11 +0530",
       "source": "The Hacker News"
     },
     {
