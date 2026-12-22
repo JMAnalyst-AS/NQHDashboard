@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:23:40.950783Z",
+  "generated_at": "2026-12-22T15:13:43.700484Z",
   "segment1": [
     {
       "title": "DOJ unseals indictment of ‘ShinyHunters’ and “TriHash”",
@@ -186,6 +186,30 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Archetyp dark web marketplace admin gets nine years in prison",
+      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "published": "Tue, 22 Dec 2026 07:17:34 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "published": "Tue, 22 Dec 2026 06:11:31 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "published": "Tue, 22 Dec 2026 05:05:05 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "published": "Tue, 22 Dec 2026 04:01:11 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Yazio data breach exposes personal data of 26.5 million users",
       "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
       "published": "Mon, 21 Dec 2026 18:00:16 -0500",
@@ -252,28 +276,28 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "published": "Sat, 19 Dec 2026 10:17:34 -0500",
-      "source": "BleepingComputer"
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "published": "Tue, 22 Dec 2026 17:31:04 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "published": "Fri, 18 Dec 2026 17:41:27 -0500",
-      "source": "BleepingComputer"
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "published": "Tue, 22 Dec 2026 17:30:00 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "published": "Fri, 18 Dec 2026 16:11:31 -0500",
-      "source": "BleepingComputer"
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "published": "Tue, 22 Dec 2026 14:21:20 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "published": "Fri, 18 Dec 2026 15:12:09 -0500",
-      "source": "BleepingComputer"
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "published": "Tue, 22 Dec 2026 13:03:08 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
@@ -369,30 +393,6 @@
       "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
       "published": "Sat, 19 Dec 2026 12:19:06 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "published": "Fri, 18 Dec 2026 23:15:31 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "published": "Fri, 18 Dec 2026 23:14:35 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "published": "Fri, 18 Dec 2026 17:32:23 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "published": "Fri, 18 Dec 2026 17:07:38 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,30 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Archetyp dark web marketplace admin gets nine years in prison",
+      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "published": "Tue, 22 Dec 2026 07:17:34 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "published": "Tue, 22 Dec 2026 06:11:31 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "published": "Tue, 22 Dec 2026 05:05:05 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "published": "Tue, 22 Dec 2026 04:01:11 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Yazio data breach exposes personal data of 26.5 million users",
       "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
       "published": "Mon, 21 Dec 2026 18:00:16 -0500",
@@ -584,28 +608,28 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "published": "Sat, 19 Dec 2026 10:17:34 -0500",
-      "source": "BleepingComputer"
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "published": "Tue, 22 Dec 2026 17:31:04 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "published": "Fri, 18 Dec 2026 17:41:27 -0500",
-      "source": "BleepingComputer"
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "published": "Tue, 22 Dec 2026 17:30:00 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "published": "Fri, 18 Dec 2026 16:11:31 -0500",
-      "source": "BleepingComputer"
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "published": "Tue, 22 Dec 2026 14:21:20 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "published": "Fri, 18 Dec 2026 15:12:09 -0500",
-      "source": "BleepingComputer"
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "published": "Tue, 22 Dec 2026 13:03:08 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
@@ -701,30 +725,6 @@
       "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
       "published": "Sat, 19 Dec 2026 12:19:06 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "published": "Fri, 18 Dec 2026 23:15:31 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "published": "Fri, 18 Dec 2026 23:14:35 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "published": "Fri, 18 Dec 2026 17:32:23 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "published": "Fri, 18 Dec 2026 17:07:38 +0530",
       "source": "The Hacker News"
     },
     {
