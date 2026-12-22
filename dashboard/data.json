@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-21T18:07:59.007028Z",
+  "generated_at": "2026-12-22T00:56:40.312288Z",
   "segment1": [
+    {
+      "title": "DOJ unseals indictment of ‘ShinyHunters’ and “TriHash”",
+      "url": "https://databreaches.net/2026/12/21/doj-unseals-indictment-of-shinyhunters-and-trihash/",
+      "published": "Mon, 21 Dec 2026 22:07:26 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "Why it took months — and a U.S. court deadline — for Navigate360 to warn victims of its hack",
       "url": "https://databreaches.net/2026/12/21/why-it-took-months-and-a-u-s-court-deadline-for-navigate360-to-warn-victims-of-its-hack/",
@@ -53,17 +59,17 @@
       "title": "Clinic owner sentenced in multimillion-dollar fraud scheme involving non-existent psychotherapy services",
       "url": "https://databreaches.net/2026/12/19/clinic-owner-sentenced-in-multimillion-dollar-fraud-scheme-involving-non-existent-psychotherapy-services/",
       "published": "Sat, 19 Dec 2026 13:11:04 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://databreaches.net/2026/12/19/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "published": "Sat, 19 Dec 2026 13:10:54 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "DOJ unseals indictment of ‘ShinyHunters’ and “TriHash”",
+      "url": "https://databreaches.net/2026/12/21/doj-unseals-indictment-of-shinyhunters-and-trihash/",
+      "published": "Mon, 21 Dec 2026 22:07:26 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "Why it took months — and a U.S. court deadline — for Navigate360 to warn victims of its hack",
       "url": "https://databreaches.net/2026/12/21/why-it-took-months-and-a-u-s-court-deadline-for-navigate360-to-warn-victims-of-its-hack/",
       "published": "Mon, 21 Dec 2026 13:33:17 +0000",
@@ -116,15 +122,15 @@
       "url": "https://databreaches.net/2026/12/19/clinic-owner-sentenced-in-multimillion-dollar-fraud-scheme-involving-non-existent-psychotherapy-services/",
       "published": "Sat, 19 Dec 2026 13:11:04 +0000",
       "source": "DataBreaches.Net"
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://databreaches.net/2026/12/19/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "published": "Sat, 19 Dec 2026 13:10:54 +0000",
-      "source": "DataBreaches.Net"
     }
   ],
   "segment3": [
+    {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "published": "Mon, 21 Dec 2026 23:05:56 +0000",
+      "source": "Krebs on Security"
+    },
     {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
@@ -180,10 +186,22 @@
       "source": "Krebs on Security"
     },
     {
-      "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
-      "url": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
-      "published": "Tue, 03 Nov 2026 02:24:31 +0000",
-      "source": "Krebs on Security"
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "published": "Mon, 21 Dec 2026 18:00:16 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "published": "Mon, 21 Dec 2026 16:02:55 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "published": "Mon, 21 Dec 2026 14:02:59 -0500",
+      "source": "BleepingComputer"
     },
     {
       "title": "LastPass warns of new phishing attacks targeting master passwords",
@@ -192,8 +210,8 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Coinbase data breach exposes customer KYC verification information",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
       "published": "Mon, 21 Dec 2026 10:26:55 -0500",
       "source": "BleepingComputer"
     },
@@ -258,22 +276,28 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "published": "Fri, 18 Dec 2026 14:54:51 -0500",
-      "source": "BleepingComputer"
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+      "published": "Tue, 22 Dec 2026 00:23:31 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-      "published": "Fri, 18 Dec 2026 10:00:10 -0500",
-      "source": "BleepingComputer"
+      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+      "published": "Tue, 22 Dec 2026 00:03:29 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "published": "Fri, 18 Dec 2026 06:24:48 -0500",
-      "source": "BleepingComputer"
+      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+      "published": "Mon, 21 Dec 2026 23:39:44 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+      "published": "Mon, 21 Dec 2026 23:26:57 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
@@ -369,30 +393,6 @@
       "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
       "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
       "published": "Fri, 18 Dec 2026 14:26:08 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "published": "Fri, 18 Dec 2026 11:34:58 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "published": "Fri, 18 Dec 2026 11:30:54 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "published": "Fri, 18 Dec 2026 10:51:43 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "published": "Fri, 18 Dec 2026 10:51:26 +0530",
       "source": "The Hacker News"
     },
     {
@@ -458,6 +458,12 @@
   ],
   "rss": [
     {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "published": "Mon, 21 Dec 2026 23:05:56 +0000",
+      "source": "Krebs on Security"
+    },
+    {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "published": "Wed, 16 Dec 2026 03:00:29 +0000",
@@ -512,10 +518,22 @@
       "source": "Krebs on Security"
     },
     {
-      "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
-      "url": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
-      "published": "Tue, 03 Nov 2026 02:24:31 +0000",
-      "source": "Krebs on Security"
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "published": "Mon, 21 Dec 2026 18:00:16 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "published": "Mon, 21 Dec 2026 16:02:55 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "published": "Mon, 21 Dec 2026 14:02:59 -0500",
+      "source": "BleepingComputer"
     },
     {
       "title": "LastPass warns of new phishing attacks targeting master passwords",
@@ -524,8 +542,8 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Coinbase data breach exposes customer KYC verification information",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
       "published": "Mon, 21 Dec 2026 10:26:55 -0500",
       "source": "BleepingComputer"
     },
@@ -590,22 +608,28 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "published": "Fri, 18 Dec 2026 14:54:51 -0500",
-      "source": "BleepingComputer"
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+      "published": "Tue, 22 Dec 2026 00:23:31 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-      "published": "Fri, 18 Dec 2026 10:00:10 -0500",
-      "source": "BleepingComputer"
+      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+      "published": "Tue, 22 Dec 2026 00:03:29 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "published": "Fri, 18 Dec 2026 06:24:48 -0500",
-      "source": "BleepingComputer"
+      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+      "published": "Mon, 21 Dec 2026 23:39:44 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+      "published": "Mon, 21 Dec 2026 23:26:57 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
@@ -701,30 +725,6 @@
       "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
       "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
       "published": "Fri, 18 Dec 2026 14:26:08 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "published": "Fri, 18 Dec 2026 11:34:58 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "published": "Fri, 18 Dec 2026 11:30:54 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "published": "Fri, 18 Dec 2026 10:51:43 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "published": "Fri, 18 Dec 2026 10:51:26 +0530",
       "source": "The Hacker News"
     },
     {
