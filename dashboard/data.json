@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:21:48.769294Z",
+  "generated_at": "2026-12-24T15:50:43.699128Z",
   "segment1": [
     {
       "title": "Jacksonville University Targeted by Qilin: Documents Containing Personal Information of Students and Family Members Published",
@@ -186,6 +186,30 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "published": "Thu, 24 Dec 2026 09:00:43 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "published": "Thu, 24 Dec 2026 08:02:50 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "published": "Thu, 24 Dec 2026 05:50:25 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "published": "Thu, 24 Dec 2026 04:49:51 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
       "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
       "published": "Wed, 23 Dec 2026 15:56:29 -0500",
@@ -252,28 +276,28 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "published": "Tue, 22 Dec 2026 13:50:58 -0500",
-      "source": "BleepingComputer"
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "published": "Thu, 24 Dec 2026 19:39:37 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "published": "Tue, 22 Dec 2026 11:32:08 -0500",
-      "source": "BleepingComputer"
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "published": "Thu, 24 Dec 2026 19:36:20 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "published": "Tue, 22 Dec 2026 10:36:47 -0500",
-      "source": "BleepingComputer"
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "published": "Thu, 24 Dec 2026 14:54:19 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "published": "Tue, 22 Dec 2026 07:17:34 -0500",
-      "source": "BleepingComputer"
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "published": "Thu, 24 Dec 2026 14:54:16 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
@@ -369,30 +393,6 @@
       "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
       "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
       "published": "Tue, 22 Dec 2026 23:12:41 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "published": "Tue, 22 Dec 2026 23:01:20 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "published": "Tue, 22 Dec 2026 20:23:38 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "published": "Tue, 22 Dec 2026 17:31:04 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "published": "Tue, 22 Dec 2026 17:30:00 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,30 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "published": "Thu, 24 Dec 2026 09:00:43 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "published": "Thu, 24 Dec 2026 08:02:50 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "published": "Thu, 24 Dec 2026 05:50:25 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "published": "Thu, 24 Dec 2026 04:49:51 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
       "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
       "published": "Wed, 23 Dec 2026 15:56:29 -0500",
@@ -584,28 +608,28 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "published": "Tue, 22 Dec 2026 13:50:58 -0500",
-      "source": "BleepingComputer"
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "published": "Thu, 24 Dec 2026 19:39:37 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "published": "Tue, 22 Dec 2026 11:32:08 -0500",
-      "source": "BleepingComputer"
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "published": "Thu, 24 Dec 2026 19:36:20 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "published": "Tue, 22 Dec 2026 10:36:47 -0500",
-      "source": "BleepingComputer"
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "published": "Thu, 24 Dec 2026 14:54:19 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "published": "Tue, 22 Dec 2026 07:17:34 -0500",
-      "source": "BleepingComputer"
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "published": "Thu, 24 Dec 2026 14:54:16 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
@@ -701,30 +725,6 @@
       "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
       "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
       "published": "Tue, 22 Dec 2026 23:12:41 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "published": "Tue, 22 Dec 2026 23:01:20 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "published": "Tue, 22 Dec 2026 20:23:38 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "published": "Tue, 22 Dec 2026 17:31:04 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "published": "Tue, 22 Dec 2026 17:30:00 +0530",
       "source": "The Hacker News"
     },
     {
