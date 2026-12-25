@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:32:40.782225Z",
+  "generated_at": "2026-12-25T08:38:49.213743Z",
   "segment1": [
     {
       "title": "How Hackers Are Stealing Your Deepest Secrets and AI is Helping",
@@ -276,6 +276,24 @@
       "source": "BleepingComputer"
     },
     {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "published": "Fri, 25 Dec 2026 12:23:34 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "published": "Fri, 25 Dec 2026 11:39:38 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "published": "Fri, 25 Dec 2026 11:16:28 +0530",
+      "source": "The Hacker News"
+    },
+    {
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "published": "Thu, 24 Dec 2026 21:32:30 +0530",
@@ -375,24 +393,6 @@
       "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
       "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
       "published": "Wed, 23 Dec 2026 17:11:17 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "published": "Wed, 23 Dec 2026 15:30:46 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-      "published": "Wed, 23 Dec 2026 13:51:46 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "published": "Wed, 23 Dec 2026 13:36:55 +0530",
       "source": "The Hacker News"
     },
     {
@@ -608,6 +608,24 @@
       "source": "BleepingComputer"
     },
     {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "published": "Fri, 25 Dec 2026 12:23:34 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "published": "Fri, 25 Dec 2026 11:39:38 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "published": "Fri, 25 Dec 2026 11:16:28 +0530",
+      "source": "The Hacker News"
+    },
+    {
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "published": "Thu, 24 Dec 2026 21:32:30 +0530",
@@ -707,24 +725,6 @@
       "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
       "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
       "published": "Wed, 23 Dec 2026 17:11:17 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "published": "Wed, 23 Dec 2026 15:30:46 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-      "published": "Wed, 23 Dec 2026 13:51:46 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "published": "Wed, 23 Dec 2026 13:36:55 +0530",
       "source": "The Hacker News"
     },
     {
