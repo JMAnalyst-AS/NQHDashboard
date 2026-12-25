@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:16:23.216960Z",
+  "generated_at": "2026-12-25T21:26:37.490051Z",
   "segment1": [
     {
       "title": "Seoul National University Hospital payment agency hacked… some patient information leaked",
@@ -276,6 +276,24 @@
       "source": "BleepingComputer"
     },
     {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "published": "Fri, 25 Dec 2026 23:58:52 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "published": "Fri, 25 Dec 2026 22:49:21 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "published": "Fri, 25 Dec 2026 21:23:47 +0530",
+      "source": "The Hacker News"
+    },
+    {
       "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
       "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
       "published": "Fri, 25 Dec 2026 15:31:01 +0530",
@@ -375,24 +393,6 @@
       "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
       "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
       "published": "Wed, 23 Dec 2026 20:59:06 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "published": "Wed, 23 Dec 2026 18:26:04 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "published": "Wed, 23 Dec 2026 17:46:48 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "published": "Wed, 23 Dec 2026 17:39:21 +0530",
       "source": "The Hacker News"
     },
     {
@@ -608,6 +608,24 @@
       "source": "BleepingComputer"
     },
     {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "published": "Fri, 25 Dec 2026 23:58:52 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "published": "Fri, 25 Dec 2026 22:49:21 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "published": "Fri, 25 Dec 2026 21:23:47 +0530",
+      "source": "The Hacker News"
+    },
+    {
       "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
       "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
       "published": "Fri, 25 Dec 2026 15:31:01 +0530",
@@ -707,24 +725,6 @@
       "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
       "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
       "published": "Wed, 23 Dec 2026 20:59:06 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "published": "Wed, 23 Dec 2026 18:26:04 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "published": "Wed, 23 Dec 2026 17:46:48 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "published": "Wed, 23 Dec 2026 17:39:21 +0530",
       "source": "The Hacker News"
     },
     {
