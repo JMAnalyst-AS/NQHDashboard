@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-26T14:42:35.722474Z",
+  "generated_at": "2026-12-26T19:17:20.696309Z",
   "segment1": [
+    {
+      "title": "JPN: My Number data from 300,000 accounts possibly leaked in cyberattack",
+      "url": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/",
+      "published": "Sat, 26 Dec 2026 17:13:17 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Charles County Schools: Apptegy Hack Touched Web Forms Used by School",
+      "url": "https://databreaches.net/2026/12/26/charles-county-schools-apptegy-hack-touched-web-forms-used-by-school/",
+      "published": "Sat, 26 Dec 2026 17:08:16 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
       "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
@@ -47,23 +59,23 @@
       "title": "Melbourne Dental Clinic patients warned after two former staff steal private data",
       "url": "https://databreaches.net/2026/12/24/melbourne-dental-clinic-patients-warned-after-two-former-staff-steal-private-data/",
       "published": "Thu, 24 Dec 2026 16:27:50 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Jacksonville University Targeted by Qilin: Documents Containing Personal Information of Students and Family Members Published",
-      "url": "https://databreaches.net/2026/12/23/jacksonville-university-targeted-by-qilin-documents-containing-personal-information-of-students-and-family-members-published/",
-      "published": "Wed, 23 Dec 2026 18:48:06 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Cyberattack in Belgium: 143 municipalities listed after the hacking of Total Waste Solutions",
-      "url": "https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/",
-      "published": "Wed, 23 Dec 2026 12:56:50 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "JPN: My Number data from 300,000 accounts possibly leaked in cyberattack",
+      "url": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/",
+      "published": "Sat, 26 Dec 2026 17:13:17 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "Charles County Schools: Apptegy Hack Touched Web Forms Used by School",
+      "url": "https://databreaches.net/2026/12/26/charles-county-schools-apptegy-hack-touched-web-forms-used-by-school/",
+      "published": "Sat, 26 Dec 2026 17:08:16 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
       "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
       "published": "Sat, 26 Dec 2026 13:17:20 +0000",
@@ -109,18 +121,6 @@
       "title": "Melbourne Dental Clinic patients warned after two former staff steal private data",
       "url": "https://databreaches.net/2026/12/24/melbourne-dental-clinic-patients-warned-after-two-former-staff-steal-private-data/",
       "published": "Thu, 24 Dec 2026 16:27:50 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Jacksonville University Targeted by Qilin: Documents Containing Personal Information of Students and Family Members Published",
-      "url": "https://databreaches.net/2026/12/23/jacksonville-university-targeted-by-qilin-documents-containing-personal-information-of-students-and-family-members-published/",
-      "published": "Wed, 23 Dec 2026 18:48:06 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Cyberattack in Belgium: 143 municipalities listed after the hacking of Total Waste Solutions",
-      "url": "https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/",
-      "published": "Wed, 23 Dec 2026 12:56:50 +0000",
       "source": "DataBreaches.Net"
     }
   ],
@@ -184,6 +184,18 @@
       "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
       "published": "Thu, 05 Nov 2026 04:36:17 +0000",
       "source": "Krebs on Security"
+    },
+    {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "published": "Sat, 26 Dec 2026 11:49:38 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "published": "Sat, 26 Dec 2026 10:32:34 -0500",
+      "source": "BleepingComputer"
     },
     {
       "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
@@ -261,18 +273,6 @@
       "title": "Game marketplace itch.io discloses data breach affecting early users",
       "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
       "published": "Wed, 23 Dec 2026 08:54:39 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "published": "Wed, 23 Dec 2026 05:40:05 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "published": "Wed, 23 Dec 2026 04:34:17 -0500",
       "source": "BleepingComputer"
     },
     {
@@ -518,6 +518,18 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "published": "Sat, 26 Dec 2026 11:49:38 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "published": "Sat, 26 Dec 2026 10:32:34 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
       "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
       "published": "Sat, 26 Dec 2026 09:31:40 -0500",
@@ -593,18 +605,6 @@
       "title": "Game marketplace itch.io discloses data breach affecting early users",
       "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
       "published": "Wed, 23 Dec 2026 08:54:39 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "published": "Wed, 23 Dec 2026 05:40:05 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "published": "Wed, 23 Dec 2026 04:34:17 -0500",
       "source": "BleepingComputer"
     },
     {
