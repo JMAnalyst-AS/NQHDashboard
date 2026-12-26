@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-26T07:45:27.671435Z",
+  "generated_at": "2026-12-26T14:42:35.722474Z",
   "segment1": [
+    {
+      "title": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
+      "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+      "published": "Sat, 26 Dec 2026 13:17:20 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "The 2026 Public Breach Census",
+      "url": "https://databreaches.net/2026/12/26/the-2026-public-breach-census/",
+      "published": "Sat, 26 Dec 2026 13:06:03 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "Seoul National University Hospital payment agency hacked… some patient information leaked",
       "url": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
@@ -47,23 +59,23 @@
       "title": "Cyberattack in Belgium: 143 municipalities listed after the hacking of Total Waste Solutions",
       "url": "https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/",
       "published": "Wed, 23 Dec 2026 12:56:50 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Cyberattack leaves servers of 13 of 14 affected institutions non-functional: Bangladesh Bank",
-      "url": "https://databreaches.net/2026/12/23/cyberattack-leaves-servers-of-13-of-14-affected-institutions-non-functional-bangladesh-bank/",
-      "published": "Wed, 23 Dec 2026 12:31:05 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Allstate cut hundreds of tech jobs the week before its cyber nightmare began",
-      "url": "https://databreaches.net/2026/12/23/allstate-cut-hundreds-of-tech-jobs-the-week-before-its-cyber-nightmare-began/",
-      "published": "Wed, 23 Dec 2026 12:30:31 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
+      "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+      "published": "Sat, 26 Dec 2026 13:17:20 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
+      "title": "The 2026 Public Breach Census",
+      "url": "https://databreaches.net/2026/12/26/the-2026-public-breach-census/",
+      "published": "Sat, 26 Dec 2026 13:06:03 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "Seoul National University Hospital payment agency hacked… some patient information leaked",
       "url": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
       "published": "Fri, 25 Dec 2026 15:39:06 +0000",
@@ -109,18 +121,6 @@
       "title": "Cyberattack in Belgium: 143 municipalities listed after the hacking of Total Waste Solutions",
       "url": "https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/",
       "published": "Wed, 23 Dec 2026 12:56:50 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Cyberattack leaves servers of 13 of 14 affected institutions non-functional: Bangladesh Bank",
-      "url": "https://databreaches.net/2026/12/23/cyberattack-leaves-servers-of-13-of-14-affected-institutions-non-functional-bangladesh-bank/",
-      "published": "Wed, 23 Dec 2026 12:31:05 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Allstate cut hundreds of tech jobs the week before its cyber nightmare began",
-      "url": "https://databreaches.net/2026/12/23/allstate-cut-hundreds-of-tech-jobs-the-week-before-its-cyber-nightmare-began/",
-      "published": "Wed, 23 Dec 2026 12:30:31 +0000",
       "source": "DataBreaches.Net"
     }
   ],
@@ -184,6 +184,12 @@
       "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
       "published": "Thu, 05 Nov 2026 04:36:17 +0000",
       "source": "Krebs on Security"
+    },
+    {
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "published": "Sat, 26 Dec 2026 09:31:40 -0500",
+      "source": "BleepingComputer"
     },
     {
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
@@ -270,10 +276,10 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-      "published": "Wed, 23 Dec 2026 03:30:49 -0500",
-      "source": "BleepingComputer"
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "published": "Sat, 26 Dec 2026 14:17:44 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
@@ -387,12 +393,6 @@
       "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
       "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
       "published": "Wed, 23 Dec 2026 22:20:51 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "published": "Wed, 23 Dec 2026 21:39:00 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,12 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "published": "Sat, 26 Dec 2026 09:31:40 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "published": "Fri, 25 Dec 2026 10:21:32 -0500",
@@ -602,10 +608,10 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-      "published": "Wed, 23 Dec 2026 03:30:49 -0500",
-      "source": "BleepingComputer"
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "published": "Sat, 26 Dec 2026 14:17:44 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
@@ -719,12 +725,6 @@
       "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
       "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
       "published": "Wed, 23 Dec 2026 22:20:51 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "published": "Wed, 23 Dec 2026 21:39:00 +0530",
       "source": "The Hacker News"
     },
     {
