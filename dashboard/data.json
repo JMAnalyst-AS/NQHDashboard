@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-27T16:28:48.566560Z",
+  "generated_at": "2026-12-27T20:55:44.312206Z",
   "segment1": [
+    {
+      "title": "FreakHosting LTD security breach: entire customer database copied",
+      "url": "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/",
+      "published": "Sun, 27 Dec 2026 16:55:49 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "Computer Crime Penalties: Maximum Prison Terms for Hacking by Country",
       "url": "https://databreaches.net/2026/12/27/computer-crime-penalties-maximum-prison-terms-for-hacking-by-country/",
@@ -53,17 +59,17 @@
       "title": "The 2026 Public Breach Census",
       "url": "https://databreaches.net/2026/12/26/the-2026-public-breach-census/",
       "published": "Sat, 26 Dec 2026 13:06:03 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Seoul National University Hospital payment agency hacked… some patient information leaked",
-      "url": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
-      "published": "Fri, 25 Dec 2026 15:39:06 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "FreakHosting LTD security breach: entire customer database copied",
+      "url": "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/",
+      "published": "Sun, 27 Dec 2026 16:55:49 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "Computer Crime Penalties: Maximum Prison Terms for Hacking by Country",
       "url": "https://databreaches.net/2026/12/27/computer-crime-penalties-maximum-prison-terms-for-hacking-by-country/",
       "published": "Sun, 27 Dec 2026 13:04:53 +0000",
@@ -115,12 +121,6 @@
       "title": "The 2026 Public Breach Census",
       "url": "https://databreaches.net/2026/12/26/the-2026-public-breach-census/",
       "published": "Sat, 26 Dec 2026 13:06:03 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "Seoul National University Hospital payment agency hacked… some patient information leaked",
-      "url": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
-      "published": "Fri, 25 Dec 2026 15:39:06 +0000",
       "source": "DataBreaches.Net"
     }
   ],
@@ -184,6 +184,12 @@
       "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
       "published": "Thu, 05 Nov 2026 04:36:17 +0000",
       "source": "Krebs on Security"
+    },
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "published": "Sun, 27 Dec 2026 11:40:59 -0500",
+      "source": "BleepingComputer"
     },
     {
       "title": "Rogers warns of data breach impacting internet and TV customers",
@@ -267,12 +273,6 @@
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
       "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
       "published": "Wed, 23 Dec 2026 12:40:49 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "published": "Wed, 23 Dec 2026 10:00:10 -0500",
       "source": "BleepingComputer"
     },
     {
@@ -518,6 +518,12 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "published": "Sun, 27 Dec 2026 11:40:59 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Rogers warns of data breach impacting internet and TV customers",
       "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
       "published": "Sun, 27 Dec 2026 10:37:46 -0500",
@@ -599,12 +605,6 @@
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
       "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
       "published": "Wed, 23 Dec 2026 12:40:49 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "published": "Wed, 23 Dec 2026 10:00:10 -0500",
       "source": "BleepingComputer"
     },
     {
