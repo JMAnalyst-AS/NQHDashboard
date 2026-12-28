@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-28T07:45:56.596022Z",
+  "generated_at": "2026-12-28T18:38:00.026606Z",
   "segment1": [
+    {
+      "title": "National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families",
+      "url": "https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/",
+      "published": "Mon, 28 Dec 2026 12:56:44 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "FreakHosting LTD security breach: entire customer database copied (1)",
       "url": "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/",
@@ -53,17 +59,17 @@
       "title": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
       "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
       "published": "Sat, 26 Dec 2026 13:17:20 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "The 2026 Public Breach Census",
-      "url": "https://databreaches.net/2026/12/26/the-2026-public-breach-census/",
-      "published": "Sat, 26 Dec 2026 13:06:03 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families",
+      "url": "https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/",
+      "published": "Mon, 28 Dec 2026 12:56:44 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "FreakHosting LTD security breach: entire customer database copied (1)",
       "url": "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/",
       "published": "Sun, 27 Dec 2026 16:55:49 +0000",
@@ -115,12 +121,6 @@
       "title": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
       "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
       "published": "Sat, 26 Dec 2026 13:17:20 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "The 2026 Public Breach Census",
-      "url": "https://databreaches.net/2026/12/26/the-2026-public-breach-census/",
-      "published": "Sat, 26 Dec 2026 13:06:03 +0000",
       "source": "DataBreaches.Net"
     }
   ],
@@ -186,6 +186,36 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "published": "Mon, 28 Dec 2026 10:45:22 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "published": "Mon, 28 Dec 2026 10:23:54 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "published": "Mon, 28 Dec 2026 09:39:18 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "published": "Mon, 28 Dec 2026 08:28:56 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "published": "Mon, 28 Dec 2026 07:23:41 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Vodafone data breach exposes banking details of some UK customers",
       "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
       "published": "Sun, 27 Dec 2026 11:40:59 -0500",
@@ -246,34 +276,34 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "published": "Thu, 24 Dec 2026 04:49:51 -0500",
-      "source": "BleepingComputer"
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "published": "Mon, 28 Dec 2026 22:30:39 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "published": "Wed, 23 Dec 2026 15:56:29 -0500",
-      "source": "BleepingComputer"
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "published": "Mon, 28 Dec 2026 21:57:40 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "published": "Wed, 23 Dec 2026 15:19:22 -0500",
-      "source": "BleepingComputer"
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "published": "Mon, 28 Dec 2026 21:39:24 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "published": "Wed, 23 Dec 2026 13:33:14 -0500",
-      "source": "BleepingComputer"
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "published": "Mon, 28 Dec 2026 21:34:50 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "published": "Wed, 23 Dec 2026 12:40:49 -0500",
-      "source": "BleepingComputer"
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "published": "Mon, 28 Dec 2026 21:17:05 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
@@ -363,36 +393,6 @@
       "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
       "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
       "published": "Fri, 25 Dec 2026 11:39:38 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "published": "Fri, 25 Dec 2026 11:16:28 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "published": "Thu, 24 Dec 2026 21:32:30 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "published": "Thu, 24 Dec 2026 19:39:37 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "published": "Thu, 24 Dec 2026 19:36:20 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "published": "Thu, 24 Dec 2026 14:54:19 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,36 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "published": "Mon, 28 Dec 2026 10:45:22 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "published": "Mon, 28 Dec 2026 10:23:54 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "published": "Mon, 28 Dec 2026 09:39:18 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "published": "Mon, 28 Dec 2026 08:28:56 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "published": "Mon, 28 Dec 2026 07:23:41 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Vodafone data breach exposes banking details of some UK customers",
       "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
       "published": "Sun, 27 Dec 2026 11:40:59 -0500",
@@ -578,34 +608,34 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "published": "Thu, 24 Dec 2026 04:49:51 -0500",
-      "source": "BleepingComputer"
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "published": "Mon, 28 Dec 2026 22:30:39 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "published": "Wed, 23 Dec 2026 15:56:29 -0500",
-      "source": "BleepingComputer"
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "published": "Mon, 28 Dec 2026 21:57:40 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "published": "Wed, 23 Dec 2026 15:19:22 -0500",
-      "source": "BleepingComputer"
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "published": "Mon, 28 Dec 2026 21:39:24 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "published": "Wed, 23 Dec 2026 13:33:14 -0500",
-      "source": "BleepingComputer"
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "published": "Mon, 28 Dec 2026 21:34:50 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "published": "Wed, 23 Dec 2026 12:40:49 -0500",
-      "source": "BleepingComputer"
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "published": "Mon, 28 Dec 2026 21:17:05 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
@@ -695,36 +725,6 @@
       "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
       "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
       "published": "Fri, 25 Dec 2026 11:39:38 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "published": "Fri, 25 Dec 2026 11:16:28 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "published": "Thu, 24 Dec 2026 21:32:30 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "published": "Thu, 24 Dec 2026 19:39:37 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "published": "Thu, 24 Dec 2026 19:36:20 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "published": "Thu, 24 Dec 2026 14:54:19 +0530",
       "source": "The Hacker News"
     },
     {
