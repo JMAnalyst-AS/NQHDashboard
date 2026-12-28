@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:40:21.265558Z",
+  "generated_at": "2026-12-28T07:45:56.596022Z",
   "segment1": [
     {
       "title": "FreakHosting LTD security breach: entire customer database copied (1)",
@@ -276,6 +276,36 @@
       "source": "BleepingComputer"
     },
     {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "published": "Mon, 28 Dec 2026 11:16:55 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "published": "Mon, 28 Dec 2026 10:04:56 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "published": "Mon, 28 Dec 2026 09:46:20 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "published": "Mon, 28 Dec 2026 09:19:24 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "published": "Mon, 28 Dec 2026 08:34:29 +0530",
+      "source": "The Hacker News"
+    },
+    {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
       "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
       "published": "Sat, 26 Dec 2026 14:17:44 +0530",
@@ -363,36 +393,6 @@
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
       "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
       "published": "Thu, 24 Dec 2026 14:54:19 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "published": "Thu, 24 Dec 2026 14:54:16 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "published": "Thu, 24 Dec 2026 12:02:03 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "published": "Thu, 24 Dec 2026 11:18:28 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "published": "Thu, 24 Dec 2026 01:06:16 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "published": "Wed, 23 Dec 2026 22:20:51 +0530",
       "source": "The Hacker News"
     },
     {
@@ -608,6 +608,36 @@
       "source": "BleepingComputer"
     },
     {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "published": "Mon, 28 Dec 2026 11:16:55 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "published": "Mon, 28 Dec 2026 10:04:56 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "published": "Mon, 28 Dec 2026 09:46:20 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "published": "Mon, 28 Dec 2026 09:19:24 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "published": "Mon, 28 Dec 2026 08:34:29 +0530",
+      "source": "The Hacker News"
+    },
+    {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
       "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
       "published": "Sat, 26 Dec 2026 14:17:44 +0530",
@@ -695,36 +725,6 @@
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
       "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
       "published": "Thu, 24 Dec 2026 14:54:19 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "published": "Thu, 24 Dec 2026 14:54:16 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "published": "Thu, 24 Dec 2026 12:02:03 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "published": "Thu, 24 Dec 2026 11:18:28 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "published": "Thu, 24 Dec 2026 01:06:16 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "published": "Wed, 23 Dec 2026 22:20:51 +0530",
       "source": "The Hacker News"
     },
     {
