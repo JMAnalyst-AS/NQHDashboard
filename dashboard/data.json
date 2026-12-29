@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:38:00.026606Z",
+  "generated_at": "2026-12-29T02:11:03.026081Z",
   "segment1": [
     {
       "title": "National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families",
@@ -186,6 +186,24 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "published": "Mon, 28 Dec 2026 17:51:08 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "published": "Mon, 28 Dec 2026 16:37:41 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "published": "Mon, 28 Dec 2026 14:59:35 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
       "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
       "published": "Mon, 28 Dec 2026 10:45:22 -0500",
@@ -255,24 +273,6 @@
       "title": "Singapore healthcare data breach impacts 1.1 million people",
       "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "published": "Thu, 24 Dec 2026 15:35:45 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "published": "Thu, 24 Dec 2026 09:00:43 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "published": "Thu, 24 Dec 2026 08:02:50 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "published": "Thu, 24 Dec 2026 05:50:25 -0500",
       "source": "BleepingComputer"
     },
     {
@@ -518,6 +518,24 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "published": "Mon, 28 Dec 2026 17:51:08 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "published": "Mon, 28 Dec 2026 16:37:41 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "published": "Mon, 28 Dec 2026 14:59:35 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
       "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
       "published": "Mon, 28 Dec 2026 10:45:22 -0500",
@@ -587,24 +605,6 @@
       "title": "Singapore healthcare data breach impacts 1.1 million people",
       "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "published": "Thu, 24 Dec 2026 15:35:45 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "published": "Thu, 24 Dec 2026 09:00:43 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "published": "Thu, 24 Dec 2026 08:02:50 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "published": "Thu, 24 Dec 2026 05:50:25 -0500",
       "source": "BleepingComputer"
     },
     {
