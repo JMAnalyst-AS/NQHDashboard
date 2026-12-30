@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:09:44.019564Z",
+  "generated_at": "2026-12-30T03:38:48.530247Z",
   "segment1": [
     {
       "title": "Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements",
@@ -126,6 +126,12 @@
   ],
   "segment3": [
     {
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "published": "Tue, 29 Dec 2026 23:17:21 +0000",
+      "source": "Krebs on Security"
+    },
+    {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
       "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
       "published": "Mon, 21 Dec 2026 23:05:56 +0000",
@@ -177,12 +183,6 @@
       "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
       "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
       "published": "Tue, 10 Nov 2026 21:55:03 +0000",
-      "source": "Krebs on Security"
-    },
-    {
-      "title": "Want to Rent an Internet Address at the White House?",
-      "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-      "published": "Thu, 05 Nov 2026 04:36:17 +0000",
       "source": "Krebs on Security"
     },
     {
@@ -274,6 +274,12 @@
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
       "published": "Mon, 28 Dec 2026 09:39:18 -0500",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "published": "Wed, 30 Dec 2026 08:08:42 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -387,12 +393,6 @@
       "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
       "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
       "published": "Mon, 28 Dec 2026 21:34:50 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "published": "Mon, 28 Dec 2026 21:17:05 +0530",
       "source": "The Hacker News"
     },
     {
@@ -458,6 +458,12 @@
   ],
   "rss": [
     {
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "published": "Tue, 29 Dec 2026 23:17:21 +0000",
+      "source": "Krebs on Security"
+    },
+    {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
       "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
       "published": "Mon, 21 Dec 2026 23:05:56 +0000",
@@ -509,12 +515,6 @@
       "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
       "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
       "published": "Tue, 10 Nov 2026 21:55:03 +0000",
-      "source": "Krebs on Security"
-    },
-    {
-      "title": "Want to Rent an Internet Address at the White House?",
-      "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-      "published": "Thu, 05 Nov 2026 04:36:17 +0000",
       "source": "Krebs on Security"
     },
     {
@@ -606,6 +606,12 @@
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
       "published": "Mon, 28 Dec 2026 09:39:18 -0500",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "published": "Wed, 30 Dec 2026 08:08:42 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -719,12 +725,6 @@
       "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
       "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
       "published": "Mon, 28 Dec 2026 21:34:50 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "published": "Mon, 28 Dec 2026 21:17:05 +0530",
       "source": "The Hacker News"
     },
     {
