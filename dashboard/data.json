@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-31T07:43:14.836673Z",
+  "generated_at": "2026-12-31T16:00:12.994990Z",
   "segment1": [
+    {
+      "title": "ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
+      "url": "https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/",
+      "published": "Thu, 31 Dec 2026 14:30:07 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "Navient Investigates Claim That Hackers Stole 1.1 Million Student Loan Records",
       "url": "https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records/",
@@ -53,17 +59,17 @@
       "title": "SG: About 494,000 Singapore Pools users’ data compromised in cybersecurity incident",
       "url": "https://databreaches.net/2026/12/29/sg-about-494000-singapore-pools-users-data-compromised-in-cybersecurity-incident/",
       "published": "Tue, 29 Dec 2026 12:37:33 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families",
-      "url": "https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/",
-      "published": "Mon, 28 Dec 2026 12:56:44 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
+      "url": "https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/",
+      "published": "Thu, 31 Dec 2026 14:30:07 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "Navient Investigates Claim That Hackers Stole 1.1 Million Student Loan Records",
       "url": "https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records/",
       "published": "Wed, 30 Dec 2026 17:28:22 +0000",
@@ -115,12 +121,6 @@
       "title": "SG: About 494,000 Singapore Pools users’ data compromised in cybersecurity incident",
       "url": "https://databreaches.net/2026/12/29/sg-about-494000-singapore-pools-users-data-compromised-in-cybersecurity-incident/",
       "published": "Tue, 29 Dec 2026 12:37:33 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families",
-      "url": "https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/",
-      "published": "Mon, 28 Dec 2026 12:56:44 +0000",
       "source": "DataBreaches.Net"
     }
   ],
@@ -184,6 +184,24 @@
       "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
       "published": "Tue, 10 Nov 2026 21:55:03 +0000",
       "source": "Krebs on Security"
+    },
+    {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "published": "Thu, 31 Dec 2026 10:49:47 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "published": "Thu, 31 Dec 2026 09:45:30 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "published": "Thu, 31 Dec 2026 03:15:23 -0500",
+      "source": "BleepingComputer"
     },
     {
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -258,22 +276,34 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Hidden Claude Code data collector used on less than 10% of users",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "published": "Tue, 29 Dec 2026 09:43:10 -0500",
-      "source": "BleepingComputer"
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "published": "Thu, 31 Dec 2026 20:47:26 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "published": "Tue, 29 Dec 2026 07:28:42 -0500",
-      "source": "BleepingComputer"
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "published": "Thu, 31 Dec 2026 17:24:01 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "published": "Tue, 29 Dec 2026 05:56:50 -0500",
-      "source": "BleepingComputer"
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "published": "Thu, 31 Dec 2026 14:21:31 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "published": "Thu, 31 Dec 2026 14:18:35 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "published": "Thu, 31 Dec 2026 14:04:19 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -363,36 +393,6 @@
       "title": "A Defensive Framework to Mitigate Agentic Attacks",
       "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
       "published": "Tue, 29 Dec 2026 17:45:11 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "published": "Tue, 29 Dec 2026 17:33:05 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "published": "Tue, 29 Dec 2026 13:20:25 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "published": "Tue, 29 Dec 2026 09:48:04 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-      "published": "Tue, 29 Dec 2026 09:37:44 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-      "published": "Tue, 29 Dec 2026 09:18:40 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,24 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "published": "Thu, 31 Dec 2026 10:49:47 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "published": "Thu, 31 Dec 2026 09:45:30 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "published": "Thu, 31 Dec 2026 03:15:23 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
       "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
       "published": "Wed, 30 Dec 2026 17:47:28 -0500",
@@ -590,22 +608,34 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Hidden Claude Code data collector used on less than 10% of users",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "published": "Tue, 29 Dec 2026 09:43:10 -0500",
-      "source": "BleepingComputer"
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "published": "Thu, 31 Dec 2026 20:47:26 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "published": "Tue, 29 Dec 2026 07:28:42 -0500",
-      "source": "BleepingComputer"
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "published": "Thu, 31 Dec 2026 17:24:01 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "published": "Tue, 29 Dec 2026 05:56:50 -0500",
-      "source": "BleepingComputer"
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "published": "Thu, 31 Dec 2026 14:21:31 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "published": "Thu, 31 Dec 2026 14:18:35 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "published": "Thu, 31 Dec 2026 14:04:19 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -695,36 +725,6 @@
       "title": "A Defensive Framework to Mitigate Agentic Attacks",
       "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
       "published": "Tue, 29 Dec 2026 17:45:11 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "published": "Tue, 29 Dec 2026 17:33:05 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "published": "Tue, 29 Dec 2026 13:20:25 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "published": "Tue, 29 Dec 2026 09:48:04 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-      "published": "Tue, 29 Dec 2026 09:37:44 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-      "published": "Tue, 29 Dec 2026 09:18:40 +0530",
       "source": "The Hacker News"
     },
     {
