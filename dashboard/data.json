@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:28:39.736413Z",
+  "generated_at": "2027-01-01T10:06:15.699968Z",
   "segment1": [
     {
       "title": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
@@ -276,6 +276,24 @@
       "source": "BleepingComputer"
     },
     {
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "published": "Fri, 01 Jan 2027 12:32:29 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "published": "Fri, 01 Jan 2027 12:24:38 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "published": "Fri, 01 Jan 2027 11:17:13 +0530",
+      "source": "The Hacker News"
+    },
+    {
       "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
       "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
       "published": "Fri, 01 Jan 2027 07:33:26 +0530",
@@ -375,24 +393,6 @@
       "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
       "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
       "published": "Tue, 29 Dec 2026 21:41:45 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "published": "Tue, 29 Dec 2026 21:37:53 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "published": "Tue, 29 Dec 2026 18:16:39 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "published": "Tue, 29 Dec 2026 18:01:15 +0530",
       "source": "The Hacker News"
     },
     {
@@ -608,6 +608,24 @@
       "source": "BleepingComputer"
     },
     {
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "published": "Fri, 01 Jan 2027 12:32:29 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "published": "Fri, 01 Jan 2027 12:24:38 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "published": "Fri, 01 Jan 2027 11:17:13 +0530",
+      "source": "The Hacker News"
+    },
+    {
       "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
       "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
       "published": "Fri, 01 Jan 2027 07:33:26 +0530",
@@ -707,24 +725,6 @@
       "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
       "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
       "published": "Tue, 29 Dec 2026 21:41:45 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "published": "Tue, 29 Dec 2026 21:37:53 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "published": "Tue, 29 Dec 2026 18:16:39 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "published": "Tue, 29 Dec 2026 18:01:15 +0530",
       "source": "The Hacker News"
     },
     {
