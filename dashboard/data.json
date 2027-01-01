@@ -1,6 +1,12 @@
 {
-  "generated_at": "2027-01-01T10:06:15.699968Z",
+  "generated_at": "2027-01-01T18:24:52.140860Z",
   "segment1": [
+    {
+      "title": "Info on thousands of Sotheby’s high-wealth bidders leaked after “nothing but silence and stalling”",
+      "url": "https://databreaches.net/2027/01/01/info-on-thousands-of-sothebys-high-wealth-bidders-leaked-after-nothing-but-silence-and-stalling/",
+      "published": "Fri, 01 Jan 2027 13:41:40 +0000",
+      "source": "DataBreaches.Net"
+    },
     {
       "title": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
       "url": "https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/",
@@ -53,17 +59,17 @@
       "title": "Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements",
       "url": "https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/",
       "published": "Tue, 29 Dec 2026 15:14:38 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "An Alleged ShinyHunters Leader: What the FBI Claimed, What the Dutch Allege, and What the Defense Says",
-      "url": "https://databreaches.net/2026/12/29/an-alleged-shinyhunters-leader-what-the-fbi-claimed-what-the-dutch-allege-and-what-the-defense-says/",
-      "published": "Tue, 29 Dec 2026 13:06:49 +0000",
       "source": "DataBreaches.Net"
     }
   ],
   "hacks": [
     {
+      "title": "Info on thousands of Sotheby’s high-wealth bidders leaked after “nothing but silence and stalling”",
+      "url": "https://databreaches.net/2027/01/01/info-on-thousands-of-sothebys-high-wealth-bidders-leaked-after-nothing-but-silence-and-stalling/",
+      "published": "Fri, 01 Jan 2027 13:41:40 +0000",
+      "source": "DataBreaches.Net"
+    },
+    {
       "title": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
       "url": "https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/",
       "published": "Thu, 31 Dec 2026 21:00:07 +0000",
@@ -115,12 +121,6 @@
       "title": "Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements",
       "url": "https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/",
       "published": "Tue, 29 Dec 2026 15:14:38 +0000",
-      "source": "DataBreaches.Net"
-    },
-    {
-      "title": "An Alleged ShinyHunters Leader: What the FBI Claimed, What the Dutch Allege, and What the Defense Says",
-      "url": "https://databreaches.net/2026/12/29/an-alleged-shinyhunters-leader-what-the-fbi-claimed-what-the-dutch-allege-and-what-the-defense-says/",
-      "published": "Tue, 29 Dec 2026 13:06:49 +0000",
       "source": "DataBreaches.Net"
     }
   ],
@@ -184,6 +184,12 @@
       "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
       "published": "Tue, 10 Nov 2026 21:55:03 +0000",
       "source": "Krebs on Security"
+    },
+    {
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "published": "Fri, 01 Jan 2027 08:31:39 -0500",
+      "source": "BleepingComputer"
     },
     {
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -270,10 +276,22 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "published": "Tue, 29 Dec 2026 14:17:32 -0500",
-      "source": "BleepingComputer"
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "published": "Fri, 01 Jan 2027 17:00:00 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "published": "Fri, 01 Jan 2027 16:50:28 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "published": "Fri, 01 Jan 2027 16:02:44 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
@@ -375,24 +393,6 @@
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
       "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
       "published": "Wed, 30 Dec 2026 10:48:45 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "published": "Wed, 30 Dec 2026 08:08:42 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "published": "Tue, 29 Dec 2026 21:41:48 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "published": "Tue, 29 Dec 2026 21:41:45 +0530",
       "source": "The Hacker News"
     },
     {
@@ -518,6 +518,12 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "published": "Fri, 01 Jan 2027 08:31:39 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
       "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
       "published": "Thu, 31 Dec 2026 15:56:54 -0500",
@@ -602,10 +608,22 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "published": "Tue, 29 Dec 2026 14:17:32 -0500",
-      "source": "BleepingComputer"
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "published": "Fri, 01 Jan 2027 17:00:00 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "published": "Fri, 01 Jan 2027 16:50:28 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "published": "Fri, 01 Jan 2027 16:02:44 +0530",
+      "source": "The Hacker News"
     },
     {
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
@@ -707,24 +725,6 @@
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
       "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
       "published": "Wed, 30 Dec 2026 10:48:45 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "published": "Wed, 30 Dec 2026 08:08:42 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "published": "Tue, 29 Dec 2026 21:41:48 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "published": "Tue, 29 Dec 2026 21:41:45 +0530",
       "source": "The Hacker News"
     },
     {
